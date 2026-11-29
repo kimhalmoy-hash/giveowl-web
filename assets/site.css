@@ -406,3 +406,25 @@ main.side:has(>.hub-om) .oppf:hover{transform:translateY(-2px);box-shadow:0 10px
 .oppf.stor .e-cta{margin:12px 0 6px}
 .oppf.stor .e-cta .knapp{display:inline-flex;justify-content:center}
 @media (max-width:760px){.oppf.stor .e-cta .knapp{width:100%}}
+/* v3 wave 2 2026-11-29 (Kim): «På denne siden» jump box on guides and gift pages (markup: scripts/lib/hub-oppsett.mjs) */
+.hub-hopp{background:#fff;border:1px solid var(--linje,#E8E1D5);border-radius:14px;padding:12px 14px 8px;margin:12px 0 16px}
+.hub-hopp-t{margin:0 0 8px;font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--dempet)}
+.hub-hopp ul{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hub-hopp li{margin:0}
+.hub-hopp ul a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;background:var(--papir,#FFF8EE);border:1px solid var(--linje,#E8E1D5);color:var(--blekk);text-decoration:none;font-weight:700;font-size:14px;line-height:1.2}
+.hub-hopp ul a:hover{border-color:var(--oransje)}
+.hub-hopp-hub{margin:0 0 10px}
+.hub-hopp-mer summary{cursor:pointer;font-weight:800;color:var(--natt-2);min-height:36px;display:flex;align-items:center;gap:8px;font-size:14px}
+.hub-hopp-mer ul{margin-top:4px}
+h2[id]{scroll-margin-top:72px}
+@media (max-width:760px){
+  .hub-hopp ul{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:20px}
+  .hub-hopp ul::-webkit-scrollbar{display:none}
+  .hub-hopp li{flex:none}
+  .hub-hopp ul a{white-space:nowrap}
+  .hub-hopp-mer ul{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none}
+  .hub-hopp-hub .knapp{display:flex;justify-content:center;width:100%}
+  main.side .julehero{padding:14px 16px!important;margin:10px 0!important;border-radius:16px}
+  main.side .julehero h1{font-size:24px;line-height:1.15;margin:0 0 4px!important}
+  main.side .julehero p{font-size:14.5px;line-height:1.4;margin:0}
+}
