@@ -208,3 +208,15 @@
     s.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var a = d.querySelector('.lm-gruppe li:not([hidden]) a'); if (a) { e.preventDefault(); location.href = a.href; } } });
   });
 })();
+
+// v2 2026-11-29 (Kim t600u): the main tab bar is one swipeable row on mobile; keep the active tab in view.
+// Same code is inline in the nav (scripts/lib/nav.mjs); this copy covers /e/ and /c/ files that R102 keeps with an older nav.
+(function () {
+  try {
+    var ul = document.querySelector('.faner .fane-liste'), a = ul && ul.querySelector('.fane[aria-current]');
+    if (!ul) return;
+    var merk = function () { ul.classList.toggle('rullet', ul.scrollLeft > 4); ul.classList.toggle('slutt', ul.scrollLeft >= ul.scrollWidth - ul.clientWidth - 4); };
+    if (a && ul.scrollWidth > ul.clientWidth + 2) { var r = a.getBoundingClientRect(), u = ul.getBoundingClientRect(); ul.scrollLeft = Math.max(0, ul.scrollLeft + (r.left - u.left) - (u.width - r.width) / 2); }
+    merk(); ul.addEventListener('scroll', merk, { passive: true });
+  } catch (e) {}
+})();

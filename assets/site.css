@@ -305,8 +305,12 @@ footer.site{background:var(--natt)}
 @media (max-width:760px){
   .faner{position:relative}
   .faner .wrap{padding:0 6px}
-  .fane-liste{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;overflow:visible}
-  .fane{justify-content:center;min-height:44px;padding:0 4px;font-size:13px;gap:5px;white-space:normal;text-align:center;line-height:1.15}
+  /* v2 2026-11-29 (Kim t600u): one swipeable row instead of a 3-row grid; assets/site.js scrolls the active tab into view */
+  .fane-liste{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}
+  .fane-liste.rullet{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 88%,transparent)}
+  .fane-liste.slutt{-webkit-mask-image:none;mask-image:none}
+  .fane-liste.rullet.slutt{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%);mask-image:linear-gradient(90deg,transparent,#000 8%)}
+  .fane{flex:none;justify-content:center;min-height:44px;padding:0 11px;font-size:13.5px;gap:6px;white-space:nowrap;text-align:center;line-height:1.15;scroll-snap-align:start}
   .fane .ant{display:none}
   .fane .prikk{width:7px;height:7px}
 }
@@ -343,12 +347,20 @@ main.side:has(>.hub-om) > h1{margin:6px 0 6px}
 main.side:has(>.hub-om) > .oppdatert-topp{margin:0 0 2px;font-size:14px;color:var(--dempet)}
 main.side:has(>.hub-om) > .ingress{margin:0 0 6px;font-size:16px}
 main.side .fs-tall{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:14px 0 4px}
-main.side .fs-tall div{background:#fff;border:1px solid var(--linje,#E8E1D5);border-radius:16px;padding:14px 18px;min-width:0}
+main.side .fs-tall{grid-template-columns:repeat(4,minmax(0,1fr))}
+main.side .fs-tall>*{background:#fff;border:1px solid var(--linje,#E8E1D5);border-radius:16px;padding:14px 18px;min-width:0;display:block;color:inherit;text-decoration:none}
+main.side .fs-tall>a{transition:transform .15s,border-color .15s}
+main.side .fs-tall>a:hover,main.side .fs-tall>a:focus-visible{border-color:var(--oransje);transform:translateY(-2px)}
+main.side .fs-tall>a span::after{content:" ›";font-weight:800}
+main.side .fs-tall>.hub-tom{opacity:.5}
+main.side .fs-tall>.hub-topp{background:#F6F3EC}
+main.side .delthode[id]{scroll-margin-top:72px}
 main.side .fs-tall b{display:block;font:800 30px/1.1 "Bricolage Grotesque","DM Sans",sans-serif;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 main.side .fs-tall span{color:var(--dempet);font-weight:600;font-size:14px}
-main.side .fs-tall div:nth-child(1) b{color:#C2410C}
-main.side .fs-tall div:nth-child(2) b{color:#C2255C}
-main.side .fs-tall div:nth-child(3) b{color:#3B5BDB}
+main.side .fs-tall>:nth-child(1) b{color:#C2410C}
+main.side .fs-tall>:nth-child(2) b{color:#C2255C}
+main.side .fs-tall>:nth-child(3) b{color:#17734B}
+main.side .fs-tall>.hub-topp b{color:#3B5BDB}
 .hub-fliser{margin:14px 0 8px;line-height:1.4}
 .hub-fliser .fs-fliser{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 10px}
 .hub-fliser .fs-flis{border-radius:16px;padding:14px 16px;color:#fff;min-height:96px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;text-decoration:none;background:var(--natt-2);transition:transform .15s;white-space:normal}
@@ -375,7 +387,10 @@ main.side:has(>.hub-om) .oppf:hover{transform:translateY(-2px);box-shadow:0 10px
 @media (max-width:760px){
   main.side:has(>.hub-om) > h1{font-size:26px;line-height:1.15}
   main.side .fs-tall{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 2px}
-  main.side .fs-tall div{padding:9px 10px;border-radius:14px}
+  main.side .fs-tall>*{padding:9px 10px;border-radius:14px}
+  main.side .fs-tall>.hub-topp{grid-column:1/-1;display:flex;align-items:baseline;gap:8px;padding:6px 12px}
+  main.side .fs-tall>.hub-topp b{font-size:16px}
+  main.side .fs-tall>.hub-topp span{display:inline}
   main.side .fs-tall b{font-size:19px;white-space:normal;overflow:visible}
   main.side .fs-tall span{font-size:12px;line-height:1.25;display:block}
   .hub-fliser{margin:10px 0 4px}
