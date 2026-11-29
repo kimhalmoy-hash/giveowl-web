@@ -336,3 +336,54 @@ main.side .gaver .gave b{font-family:var(--font-h);line-height:1.25}
 main.side .gaver .pris{color:var(--blekk);font-family:var(--font-h);font-weight:800}
 main.side .gaver .knapp{display:block;margin-top:auto;background:var(--k-gave-l);color:var(--k-gave);border-radius:999px;padding:8px 12px;text-align:center;font-weight:800}
 main.side .gaver .gave:hover .knapp{background:var(--k-gave);color:#fff}
+
+/* ===== Hub-oppsett 2026-11-29 (Kim t595u): /c/ lists in the front page's style. Markup: scripts/lib/hub-oppsett.mjs ===== */
+main.side:has(>.hub-om) > .sti{margin-bottom:6px}
+main.side:has(>.hub-om) > h1{margin:6px 0 6px}
+main.side:has(>.hub-om) > .oppdatert-topp{margin:0 0 2px;font-size:14px;color:var(--dempet)}
+main.side:has(>.hub-om) > .ingress{margin:0 0 6px;font-size:16px}
+main.side .fs-tall{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin:14px 0 4px}
+main.side .fs-tall div{background:#fff;border:1px solid var(--linje,#E8E1D5);border-radius:16px;padding:14px 18px;min-width:0}
+main.side .fs-tall b{display:block;font:800 30px/1.1 "Bricolage Grotesque","DM Sans",sans-serif;letter-spacing:-.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+main.side .fs-tall span{color:var(--dempet);font-weight:600;font-size:14px}
+main.side .fs-tall div:nth-child(1) b{color:#C2410C}
+main.side .fs-tall div:nth-child(2) b{color:#C2255C}
+main.side .fs-tall div:nth-child(3) b{color:#3B5BDB}
+.hub-fliser{margin:14px 0 8px;line-height:1.4}
+.hub-fliser .fs-fliser{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 10px}
+.hub-fliser .fs-flis{border-radius:16px;padding:14px 16px;color:#fff;min-height:96px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;text-decoration:none;background:var(--natt-2);transition:transform .15s;white-space:normal}
+.hub-fliser .fs-flis:hover{transform:translateY(-2px)}
+.hub-fliser .fs-flis:focus-visible{outline:3px solid var(--oransje);outline-offset:2px}
+.hub-fliser .fl-navn{font-family:var(--font-h,inherit);font-weight:800;font-size:16px;line-height:1.2;overflow-wrap:anywhere}
+.hub-fliser .fl-tall{font-size:26px;line-height:1}
+.hub-fliser .fl-konk{background:var(--k-konk)}.hub-fliser .fl-kal{background:var(--k-kal)}.hub-fliser .fl-bw{background:var(--k-bw)}
+.hub-fliser .fl-gave{background:var(--k-gave)}.hub-fliser .fl-onske{background:#0F766E}.hub-fliser .fl-guide{background:var(--k-guide)}
+.hub-fliser .flere-mer{margin:0 0 6px}
+.hub-fliser .flere-mer summary{cursor:pointer;font-weight:800;color:var(--natt-2);min-height:40px;display:flex;align-items:center;gap:8px}
+main.side:has(>.hub-om) .delthode{margin:22px 0 12px}
+main.side:has(>.hub-om) .oppfliste{gap:20px}
+main.side:has(>.hub-om) .oppf{background:#fff;border:1px solid var(--linje,#E8E1D5);border-radius:14px;box-shadow:none;transition:transform .2s,box-shadow .2s}
+main.side:has(>.hub-om) .oppf:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,33,61,.10)}
+.hub-om{margin:44px 0 18px;padding:18px 20px 6px;border-top:1px solid var(--linje,#E8E1D5);background:rgba(255,255,255,.45);border-radius:16px;color:var(--dempet);font-size:14.5px;line-height:1.6}
+.hub-om h2{font-size:18px;margin:18px 0 8px;color:var(--blekk)}
+.hub-om h3{font-size:15px;margin:14px 0 4px;color:var(--blekk)}
+.hub-om p,.hub-om li{font-size:14.5px}
+.hub-om > *:first-child{margin-top:0}
+.hub-om .hubfakta,.hub-om .hubseksjon,.hub-om .relatert,.hub-om .oversikt{background:none;border:0;box-shadow:none;padding:0;margin:0 0 16px}
+.hub-om .knapp{font-size:14px}
+@media (prefers-reduced-motion:reduce){.hub-fliser .fs-flis,main.side .oppf{transition:none}}
+@media (max-width:760px){
+  main.side:has(>.hub-om) > h1{font-size:26px;line-height:1.15}
+  main.side .fs-tall{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 2px}
+  main.side .fs-tall div{padding:9px 10px;border-radius:14px}
+  main.side .fs-tall b{font-size:19px;white-space:normal;overflow:visible}
+  main.side .fs-tall span{font-size:12px;line-height:1.25;display:block}
+  .hub-fliser{margin:10px 0 4px}
+  .hub-fliser .fs-fliser{display:flex;overflow-x:auto;gap:8px;scrollbar-width:none;scroll-snap-type:x proximity;margin:0 -20px 8px;padding:0 20px 2px}
+  .hub-fliser .fs-fliser::-webkit-scrollbar{display:none}
+  .hub-fliser .fs-flis{flex:none;width:158px;min-height:64px;padding:10px 12px;scroll-snap-align:start;flex-direction:row-reverse;align-items:center;justify-content:flex-end;gap:8px}
+  .hub-fliser .fl-navn{font-size:13px;line-height:1.25;overflow-wrap:normal;word-break:normal;hyphens:auto;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .hub-fliser .fl-tall{font-size:22px}
+  main.side:has(>.hub-om) .delthode{margin:16px 0 10px}
+  .hub-om{padding:14px 14px 4px;margin-top:32px}
+}
