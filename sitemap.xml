@@ -1382,7 +1382,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/ca/black-friday-contests/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/black-friday-sweepstakes/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/black-week-konkurranser/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/black-week-tavlingar/"/>
@@ -1473,6 +1473,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/us/win-a-trip-sweepstakes/"/>
   </url>
   <url>
+    <loc>https://giveowl.com/c/ca/daily/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/daily/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/daily/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/daily/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/daily/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/us/daily/"/>
+  </url>
+  <url>
     <loc>https://giveowl.com/c/de/new/</loc>
     <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/new/"/>
@@ -1482,6 +1492,7 @@
   <url>
     <loc>https://giveowl.com/c/de/daily/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/daily/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/daily/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/daily/"/>
@@ -1491,6 +1502,7 @@
   <url>
     <loc>https://giveowl.com/c/fr/daily/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/daily/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/daily/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/daily/"/>
@@ -1507,6 +1519,7 @@
   <url>
     <loc>https://giveowl.com/c/no/daily/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/daily/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/daily/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/daily/"/>
@@ -1516,6 +1529,7 @@
   <url>
     <loc>https://giveowl.com/c/us/daily/</loc>
     <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/daily/"/>
     <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/daily/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/daily/"/>
@@ -1808,7 +1822,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/guide/black-friday-12-days-giveaways-2026/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/guide/black-friday-12-days-giveaways-2026/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/black-week-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/black-week-2026/"/>
@@ -2097,7 +2111,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/guide/christmas-giveaways-2026/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://giveowl.com/nl/gids/kerstwinacties-2026-nederland-belgie/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/julekonkurranser-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/jultavlingar-2026/"/>
@@ -2382,6 +2396,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/the-columbia-diner--columbia-diner-christmas-advent-calendar--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/hertz-bilutleie--hertz-adventskalender--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2462,6 +2480,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/juntos--calendrier-de-l-avent-juntos--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/maplatine--calendrier-de-l-avent-maplatine--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -2487,6 +2509,10 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/dr-oetker-cr--dr-oetker-adventni-kalendar--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/fargeland--fargelands-julekalender--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -2611,6 +2637,10 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/rtbf--grand-calendrier-de-l-avent-rtbf--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/ventura-travel--ventura-travel-christmas-game--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -3230,6 +3260,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/absolute-radio--absolute-radio-x-british-gas-christmas-card-giveaway--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/pikki-33c--grand-jeu-de-noel-pikki-dashcam-4k--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -3379,6 +3413,10 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/normal--normals-store-juleterningspill--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/archery-country--archery-country-christmas-sweepstakes--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -3626,6 +3664,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/hyro--hyro-cyber-monday-sweepstakes--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/ofm-checkers--checkers-better-together-christmas-flights--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -3651,6 +3693,10 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/park-place-operations-fast-park--fast-park-12-days-of-giveaways--2026/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/digikey--digikey-digiwish-12-days-of-digikey--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
