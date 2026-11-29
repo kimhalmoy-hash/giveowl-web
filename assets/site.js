@@ -220,3 +220,54 @@
     merk(); ul.addEventListener('scroll', merk, { passive: true });
   } catch (e) {}
 })();
+
+// Claude G-001 (2026-11-29): one number everywhere. The build writes /assets/nav-tall.json (the «Åpne nå» count of each /c/<cc>/);
+// pages that R102 kept with an older menu get today's numbers here: the tab, the «All» chip, the country picker and «See all N open».
+(function () {
+  try {
+    if (!document.querySelector('.faner .f-konk .ant, .subnav-lenker .ant, .lm-n')) return;
+    fetch('/assets/nav-tall.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (t) {
+      if (!t) return;
+      var cc = function (href) { var m = /^\/c\/([a-z]{2})\/$/.exec(href || ''); return m ? m[1].toUpperCase() : null; };
+      var sett = function (el, n) { if (el && n != null && el.textContent !== String(n)) el.textContent = String(n); };
+      Array.prototype.forEach.call(document.querySelectorAll('.faner a.f-konk, .subnav-lenker a, .lm-panel a'), function (a) {
+        var k = cc(a.getAttribute('href')); if (!k || t[k] == null) return;
+        sett(a.querySelector('.ant, .lm-n'), t[k]);
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('.relalle a.knapp'), function (a) {
+        var k = cc(a.getAttribute('href')); if (!k || t[k] == null) return;
+        var f = a.firstChild; if (f && f.nodeType === 3 && /\d+/.test(f.nodeValue)) f.nodeValue = f.nodeValue.replace(/\d+/, String(t[k]));
+      });
+    }).catch(function () {});
+  } catch (e) {}
+})();
+
+// Claude G-006/G-007/G-003 (2026-11-29): list cards on /c/ pages. The build puts data-slutt/data-start/data-int on each card;
+// here they get «Frist i dag» (red) / «i morgen» / «om X dager», the prize value as a badge, a «Se konkurransen» line
+// (the whole card is clickable through its title link) and «In English» on worldwide entries. No JS: the card is as before.
+(function () {
+  try {
+    var kort = document.querySelectorAll('article.oppf[data-slutt], article.oppf[data-start], article.oppf[data-int]');
+    if (!kort.length) return;
+    var L = document.documentElement.getAttribute('lang') || 'en', k2 = L.split('-')[0];
+    var SE = { nb: 'Se konkurransen', sv: 'Se tävlingen', da: 'Se konkurrencen', de: 'Zum Gewinnspiel', fi: 'Katso arvonta', en: 'See the giveaway', fr: 'Voir le concours', es: 'Ver el sorteo', it: 'Vedi il concorso', nl: 'Bekijk de winactie', pl: 'Zobacz konkurs', pt: 'Ver o sorteio', tr: 'Çekilişi gör', ja: '詳細を見る', ko: '자세히 보기', zh: '查看详情', hi: 'देखें', id: 'Lihat kontes', ar: 'عرض المسابقة', cs: 'Zobrazit soutěž' };
+    var ENG = { nb: 'På engelsk', sv: 'På engelska', da: 'På engelsk', de: 'Auf Englisch', fi: 'Englanniksi', fr: 'En anglais', es: 'En inglés', it: 'In inglese', nl: 'In het Engels', pl: 'Po angielsku', pt: 'Em inglês', tr: 'İngilizce', ja: '英語', ko: '영어', zh: '英文', hi: 'अंग्रेज़ी में', id: 'Bahasa Inggris', ar: 'بالإنجليزية', cs: 'V angličtině' };
+    var idag; try { idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { idag = new Date().toISOString().slice(0, 10); }
+    var dager = function (d) { return Math.round((Date.parse(d + 'T12:00:00Z') - Date.parse(idag + 'T12:00:00Z')) / 864e5); };
+    var rtf = null; try { rtf = new Intl.RelativeTimeFormat(L, { numeric: 'auto' }); } catch (e) {}
+    var stor = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
+    Array.prototype.forEach.call(kort, function (a) {
+      if (a.getAttribute('data-pyntet')) return; a.setAttribute('data-pyntet', '1');
+      var tags = a.querySelector('.tags'), lenke = a.querySelector('h3 a');
+      if (!tags) { tags = document.createElement('p'); tags.className = 'tags'; var h3 = a.querySelector('h3'); if (h3) h3.parentNode.insertBefore(tags, h3.nextSibling); else return; }
+      var merke = function (txt, cls) { var s = document.createElement('span'); s.className = 'tag ' + cls; s.textContent = txt; tags.insertBefore(s, tags.firstChild); return s; };
+      var sl = a.getAttribute('data-slutt'), st = a.getAttribute('data-start'), apen = !st || dager(st) <= 0;
+      if (sl && apen && rtf) { var n = dager(sl);
+        if (n >= 0 && n <= 7) { var dt = a.querySelector('dl dt'); var frist = dt ? dt.textContent.trim() : '';
+          merke(n <= 1 && frist ? frist + ' ' + rtf.format(n, 'day') : stor(rtf.format(n, 'day')), n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); } }
+      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + v.textContent.replace(/^\s*\(|\)\s*$/g, ''), 'premie'); b.setAttribute('aria-hidden', 'true'); }
+      if (a.getAttribute('data-int') && k2 !== 'en') { merke('🌍 ' + (ENG[k2] || 'English'), 'engelsk'); var h = a.querySelector('h3'); if (h) h.setAttribute('lang', 'en'); }
+      if (lenke) { var se = document.createElement('p'); se.className = 'oppf-se'; se.setAttribute('aria-hidden', 'true'); se.textContent = (SE[k2] || SE.en) + (document.documentElement.dir === 'rtl' ? ' ←' : ' →'); a.appendChild(se); a.classList.add('oppf-klikk'); }
+    });
+  } catch (e) {}
+})();

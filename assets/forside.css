@@ -232,3 +232,19 @@ footer.site .fotland .fl-grid a{white-space:nowrap}
   .fl-navn{font-size:16px}.fl-tall{font-size:26px}
   .fs-bwband{padding:18px}.fs-bwband h2{font-size:24px}.fs-bw-knapp{width:100%;text-align:center}
 }
+/* Claude-gjennomgang 2026-11-29: G-012 number boxes are links; G-011 card rows get arrows (mouse) and an edge fade; G-003 «In English» */
+.fs-tall>a{display:block;background:#fff;border:1px solid var(--fs-line);border-radius:16px;padding:16px 20px;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+.fs-tall>a:hover,.fs-tall>a:focus-visible{border-color:var(--oransje,#F7931E);transform:translateY(-2px)}
+.fs-tall>a span::after{content:" ›";font-weight:800}
+.fs-tall>a:nth-child(1) b{color:#C2410C}.fs-tall>a:nth-child(2) b{color:#17734B}.fs-tall>a:nth-child(3) b{color:#C2255C}.fs-tall>a:nth-child(4) b{color:#3B5BDB}
+@media (max-width:760px){.fs-tall>a{flex:none;min-width:0;padding:10px 14px;border-radius:16px}}
+.fs-sprak{display:inline-block;margin-left:4px;font-size:11.5px;font-weight:800;border-radius:6px;padding:1px 6px;background:#EEF0F8;color:#2B3A7A;vertical-align:1px}
+.fs-radvindu{position:relative}
+.fs-radvindu.kan-h .fs-rad{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}
+.fs-radvindu.kan-v.kan-h .fs-rad{-webkit-mask-image:linear-gradient(90deg,transparent,#000 56px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
+.fs-radvindu.kan-v:not(.kan-h) .fs-rad{-webkit-mask-image:linear-gradient(90deg,transparent,#000 56px);mask-image:linear-gradient(90deg,transparent,#000 56px)}
+.fs-pil{position:absolute;top:calc(50% - 30px);z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid rgba(27,21,48,.15);background:#fff;color:#1B1530;font:800 26px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 6px 18px -8px rgba(0,0,0,.45);display:none;align-items:center;justify-content:center;padding:0 0 3px}
+.fs-pil-v{left:-10px}.fs-pil-h{right:-10px}
+.fs-radvindu.kan-v .fs-pil-v,.fs-radvindu.kan-h .fs-pil-h{display:flex}
+.fs-pil:focus-visible{outline:3px solid var(--oransje,#F7931E);outline-offset:2px}
+.fs-kropp h3{overflow-wrap:break-word;hyphens:manual}

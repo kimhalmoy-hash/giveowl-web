@@ -62,7 +62,8 @@
     var topp = konk.filter(function (e) { return e.premieVerdi && e.valuta === cur; }).sort(function (a, b) { return b.premieVerdi - a.premieVerdi; });
     var hall = konk.filter(function (e) { return (e.tags || []).indexOf('halloween') >= 0 || HALLOWEEN.test(e.tittel + ' ' + e.premie); });
     var bw = konk.filter(function (e) { return (e.tags || []).indexOf('black-friday') >= 0 || BLACKWEEK.test(e.tittel); });
-    var uke = konk.filter(function (e) { return e.slutt && dagerMellom(idag, e.slutt) <= 7; }).length;
+    // Claude G-001: «frist innen 7 dager» counts like the country page's box (open, confirmed contests, purchase or not).
+    var uke = o.alle.filter(function (e) { var d = e.slutt ? dagerMellom(idag, e.slutt) : -1; return (e.land === land || e.land === 'INT') && e.type === 'konkurranse' && e.status === 'aktiv' && e.bekreftet !== false && d >= 0 && d <= 7; }).length;
     // R28 (2026-11-01): the advent-calendar NUMBER is the hubs' number (confirmed + expected: every calendar that has not ended, purchase or not).
     // English front page (/): all countries, the same number as /advent-calendars/. Language pages: only the country's own calendars (no INT).
     // Under 3 the number is hidden (the cards stay). The cards themselves are unchanged.
@@ -71,15 +72,20 @@
   }
 
   function kortHtml(e, o) {
+    // Claude G-003: worldwide (INT) entries are written in English (README content rule); on other languages they say so.
+    var eng = e.land === 'INT' && o.lang !== 'en' && !!o.T.engelsk;
     var T = o.T, c = R.cover(e.arrangor), logo = logoImg(e, 'fs-logo'), snart = e.type === 'konkurranse' && e.slutt && dagerMellom(o.idag, e.slutt) <= 3;
     var merke = e.sponset ? '<span class="fs-merke fs-ann">' + esc(T.spons) + '</span>' : snart ? '<span class="fs-merke fs-snart">' + esc(T.snart) + '</span>' : e.funnet === o.idag ? '<span class="fs-merke fs-ny">' + esc(T.ny) + '</span>' : '';
     var verdi = e.premieVerdi && e.valuta ? '<span class="fs-verdi">' + esc(penger(e.premieVerdi, e.valuta, o.locale)) + '</span>' : '';
-    var tid = e.type === 'julekalender' || e.status === 'kommer' ? (e.start ? T.kommer + (T.kol || ':') + ' ' + dato(e.start, o.locale) : T.kommer) : e.slutt ? T.frist + (T.kol || ':') + ' ' + dato(e.slutt, o.locale) : '';
+    // Claude G-002 (2026-11-29): an entry whose start date is today or earlier is open, not «Kommer» (also between builds: the browser re-renders with today's date).
+    var apen = e.status !== 'kommer' ? (e.start ? e.start <= o.idag : true) : (e.start ? e.start <= o.idag : false);
+    var tid = (e.type === 'julekalender' || e.status === 'kommer') && !apen ? (e.start ? T.kommer + (T.kol || ':') + ' ' + dato(e.start, o.locale) : T.kommer) : e.slutt ? T.frist + (T.kol || ':') + ' ' + dato(e.slutt, o.locale) : '';
     var igjen = '';
-    if (e.type === 'konkurranse' && e.slutt && e.status !== 'kommer') { var n = dagerMellom(o.idag, e.slutt); igjen = n <= 0 ? stor(T.idag) : n === 1 ? stor(T.imorgen) : flertall(T.igjen, n, o.locale); }
+    if (e.type === 'julekalender' && apen && T.apen) igjen = e.start === o.idag && T.apnerIdag ? T.apnerIdag : T.apen;
+    if (e.type === 'konkurranse' && e.slutt && apen) { var n = dagerMellom(o.idag, e.slutt); igjen = n <= 0 ? stor(T.idag) : n === 1 ? stor(T.imorgen) : flertall(T.igjen, n, o.locale); }
     return '<a class="fs-kort" href="/e/' + encodeURIComponent(e.id) + '/">' +
       '<div class="fs-cover fs-m' + c.m + (logo ? ' fs-medlogo' : ' fs-pos' + c.pos) + '" style="--ca:' + c.a + ';--cb:' + c.b + ';--ci:' + c.i + ';--cv:' + c.v + 'deg">' + (logo || '<span class="fs-ini" aria-hidden="true">' + esc(initialer(e.arrangor)) + '</span>') + merke + verdi + '</div>' +
-      '<div class="fs-kropp"><div class="fs-org" dir="auto">' + (e.land === 'INT' ? '🌍 ' : '') + esc(kort(orgNavn(e.arrangor), 40)) + '</div><h3 dir="auto">' + esc(kort(e.tittel, 72)) + '</h3><p dir="auto">' + esc(kort(e.premie, 110)) + '</p>' +
+      '<div class="fs-kropp"><div class="fs-org" dir="auto">' + (e.land === 'INT' ? '🌍 ' : '') + esc(kort(orgNavn(e.arrangor), 40)) + (eng ? ' <span class="fs-sprak">' + esc(T.engelsk) + '</span>' : '') + '</div><h3 dir="auto"' + (eng ? ' lang="en"' : '') + '>' + esc(kort(e.tittel, 72)) + '</h3><p dir="auto"' + (eng ? ' lang="en"' : '') + '>' + esc(kort(e.premie, 110)) + '</p>' +
       '<div class="fs-fot">' + (tid ? '<span class="fs-frist' + (snart ? ' fs-rod' : '') + '">' + esc(tid) + '</span>' : '') + (igjen ? '<span class="fs-igjen">' + esc(igjen) + '</span>' : '') + '</div></div></a>';
   }
   function alleLenke(o, type, n, url) { return '<a class="fs-alle" href="' + (url || '/browse/?land=' + o.land + '&amp;fane=' + type) + '">' + esc(o.T.alle) + (n != null ? ' (' + n + ')' : '') + ' ' + (o.lang === 'ar' ? '←' : '→') + '</a>'; }
@@ -106,8 +112,14 @@
     h += chips(true);
     if (o.usa === 'merk') h += '<p class="fs-usa-merk"><b>' + (K.flagg.US || '') + ' ' + esc(T.usa_h) + '.</b> ' + esc(T.usa_u) + '</p>';
     var t0 = L.topp[0];
-    h += '<div class="fs-tall"><div><b>' + L.konk.length + '</b><span>' + esc(T.konk) + '</span></div>' + (L.julN ? '<div><b>' + L.julN + '</b><span>' + esc(T.jul) + '</span></div>' : '') +
-      '<div><b>' + L.uke + '</b><span>' + esc(T.uke) + '</span></div>' + (t0 ? '<div><b>' + esc(penger(t0.premieVerdi, t0.valuta, o.locale)) + '</b><span>' + esc(T.topp) + '</span></div>' : '') + '</div>';
+    // Claude G-001: the first number is the tab's number (the «Åpne nå» count of /c/<cc>/, from o.apne written by the build); G-012: every box is a link.
+    var nK = o.apne && o.apne[o.land] != null ? o.apne[o.land] : L.konk.length, lc = String(o.land || '').toLowerCase();
+    var landHref = K.land && K.land.indexOf(o.land) >= 0 ? '/c/' + lc + '/' : '/browse/?land=' + o.land + '&amp;fane=konkurranse';
+    var julHref = L.julGlob ? '/advent-calendars/' : (K.kal && K.kal[o.land]) || '/browse/?land=' + o.land + '&amp;fane=julekalender';
+    var ukeHref = K.snart && K.snart.indexOf(o.land) >= 0 ? '/c/' + lc + '/ending-soon/' : landHref;
+    var boks = function (href, b, lab) { return '<a href="' + href + '"><b>' + b + '</b><span>' + esc(lab) + '</span></a>'; };
+    h += '<div class="fs-tall">' + boks(landHref, nK, T.konk) + (L.julN ? boks(julHref, L.julN, T.jul) : '') +
+      boks(ukeHref, L.uke, T.uke) + (t0 ? boks(L.topp.length >= 3 ? '#fs-topp' : landHref, esc(penger(t0.premieVerdi, t0.valuta, o.locale)), T.topp) : '') + '</div>';
     var julLenke = alleLenke(o, 'julekalender', L.julN, L.julGlob ? '/advent-calendars/' : null); // R28: on / the number is all countries, so it links to /advent-calendars/
     var julVist = false, rad = function (l) { return '<div class="fs-rad">' + l.map(function (e) { return kortHtml(e, o); }).join('') + '</div>'; };
     if (o.tema === 'jul' && L.jul.length) { julVist = true; h += '<section class="fs-sesong fs-ses-jul">' + hode('🎄 ' + esc(T.jul), L.julN, julLenke) + rad(L.jul.slice(0, 12)) + '</section>'; }
@@ -118,12 +130,12 @@
       // Norwegian front page: Norwegian advent calendars first, then the newest open Norwegian contests (not 'ending soon').
       if (!julVist && L.jul.length) { julVist = true; h += '<section class="fs-sek">' + hode('🎄 ' + esc(T.jul), L.julN, julLenke) + rad(L.jul.slice(0, 12)) + '</section>'; }
       var nye = L.konk.filter(function (e) { return e.status === 'aktiv' && e.land === 'NO'; }).slice().sort(function (a, b) { return (b.funnet || '').localeCompare(a.funnet || '') || (b.slutt || '9999').localeCompare(a.slutt || '9999'); }).slice(0, 8);
-      if (nye.length) h += '<section class="fs-sek">' + hode('🆕 Nye konkurranser i Norge', null, alleLenke(o, 'konkurranse', L.konk.length)) + '<div class="fs-kgrid">' + nye.map(function (e) { return kortHtml(e, o); }).join('') + '</div></section>';
+      if (nye.length) h += '<section class="fs-sek">' + hode('🆕 Nye konkurranser i Norge', null, alleLenke(o, 'konkurranse', nK, landHref)) + '<div class="fs-kgrid">' + nye.map(function (e) { return kortHtml(e, o); }).join('') + '</div></section>';
     }
     var snart = hjemNb ? [] : medSpons(L.konk.filter(function (e) { return e.status === 'aktiv'; })).slice(0, 8);
-    if (snart.length) h += '<section class="fs-sek">' + hode('🔥 ' + esc(T.slutter.replace('{land}', ln)), null, alleLenke(o, 'konkurranse', L.konk.length)) + '<div class="fs-kgrid">' + snart.map(function (e) { return kortHtml(e, o); }).join('') + '</div></section>';
+    if (snart.length) h += '<section class="fs-sek">' + hode('🔥 ' + esc(T.slutter.replace('{land}', ln)), null, alleLenke(o, 'konkurranse', nK, landHref)) + '<div class="fs-kgrid">' + snart.map(function (e) { return kortHtml(e, o); }).join('') + '</div></section>';
     if (!julVist && L.jul.length) h += '<section class="fs-sek">' + hode('🎄 ' + esc(T.jul), L.julN, julLenke) + rad(L.jul.slice(0, 12)) + '</section>';
-    if (L.topp.length >= 3) h += '<section class="fs-sek">' + hode('🏆 ' + esc(T.topp)) + '<p class="fs-under">' + esc(T.topp_u) + '</p><ol class="fs-toppliste">' + L.topp.slice(0, 6).map(function (e, i) {
+    if (L.topp.length >= 3) h += '<section class="fs-sek" id="fs-topp">' + hode('🏆 ' + esc(T.topp)) + '<p class="fs-under">' + esc(T.topp_u) + '</p><ol class="fs-toppliste">' + L.topp.slice(0, 6).map(function (e, i) {
       return '<li><a class="fs-t5" href="/e/' + encodeURIComponent(e.id) + '/"><span class="fs-rank" aria-hidden="true">' + (i + 1) + '</span><span class="fs-t5t">' + logoImg(e, 'fs-t5l') + '<span class="fs-t5x"><b dir="auto">' + esc(kort(e.tittel, 70)) + '</b><small dir="auto">' + esc(kort(orgNavn(e.arrangor), 40)) + (e.slutt ? ' · ' + esc(T.frist + ': ' + dato(e.slutt, o.locale)) : '') + '</small></span></span><span class="fs-v">' + esc(penger(e.premieVerdi, e.valuta, o.locale)) + '</span></a></li>'; }).join('') + '</ol></section>';
     return h;
   };
