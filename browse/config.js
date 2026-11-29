@@ -6,5 +6,5 @@ window.LUKE_CONFIG = {
   submitUrl: '../submit/',
   homeUrl: '../',
   web: true,
-  sesong: {"id":"black-friday","tag":"black-friday","fra":"2026-11-01","til":"2026-11-30","min":5,"antall":{"AU":6,"US":49,"DK":6,"DE":8,"GB":6,"NZ":2,"NO":5,"SE":4,"CA":7,"FI":2,"NL":4,"ZA":1,"ES":1,"FR":1,"MX":1,"AT":1,"INT":1}}
+  sesong: {"id":"black-friday","tag":"black-friday","fra":"2026-11-01","til":"2026-11-30","min":5,"antall":{"AU":6,"US":49,"DK":6,"DE":8,"GB":6,"NZ":2,"NO":5,"CA":7,"FI":2,"SE":4,"NL":4,"ZA":1,"ES":1,"FR":1,"MX":1,"AT":1,"INT":1}}
 };
