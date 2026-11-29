@@ -402,3 +402,7 @@ main.side:has(>.hub-om) .oppf:hover{transform:translateY(-2px);box-shadow:0 10px
   main.side:has(>.hub-om) .delthode{margin:16px 0 10px}
   .hub-om{padding:14px 14px 4px;margin-top:32px}
 }
+/* v3 2026-11-29 (Kim): /e/ pages – button and deadline first (markup: scripts/lib/hub-oppsett.mjs eOppsett) */
+.oppf.stor .e-cta{margin:12px 0 6px}
+.oppf.stor .e-cta .knapp{display:inline-flex;justify-content:center}
+@media (max-width:760px){.oppf.stor .e-cta .knapp{width:100%}}
