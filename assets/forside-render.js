@@ -67,7 +67,8 @@
     // R28 (2026-11-01): the advent-calendar NUMBER is the hubs' number (confirmed + expected: every calendar that has not ended, purchase or not).
     // English front page (/): all countries, the same number as /advent-calendars/. Language pages: only the country's own calendars (no INT).
     // Under 3 the number is hidden (the cards stay). The cards themselves are unchanged.
-    var glob = o.lang === 'en', julN = o.alle.filter(function (e) { return e.type === 'julekalender' && e.status !== 'utløpt' && !(e.slutt && e.slutt < idag) && (glob || e.land === land); }).length;
+    // Claude G-026 (30.11): unconfirmed calendars (bekreftet:false) are not counted, like the hubs (kalBek), so 79 vs 70 cannot happen.
+    var glob = o.lang === 'en', julN = o.alle.filter(function (e) { return e.type === 'julekalender' && e.status !== 'utløpt' && e.bekreftet !== false && !(e.slutt && e.slutt < idag) && (glob || e.land === land); }).length;
     return { konk: konk, jul: jul, topp: topp, hall: hall, bw: bw, uke: uke, julN: julN >= 3 ? julN : null, julGlob: glob };
   }
 

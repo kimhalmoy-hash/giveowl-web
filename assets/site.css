@@ -461,3 +461,4 @@ main.side.bred:has(>.hub-om) .hub-fliser .fs-flis{min-height:84px}
 /* G-004 desktop: five wide tiles in the 1200 px row so long compounds (Weihnachtsgewinnspiele) fit on one line */
 @media (min-width:761px){main.side.bred:has(>.hub-om) .hub-fliser .fs-fliser{grid-template-columns:repeat(auto-fill,minmax(212px,1fr))}
   main.side.bred:has(>.hub-om) .hub-fliser .fl-navn{font-size:15px}}
+.hub-fliser .flere-en{margin:0 0 8px;font-weight:700}.hub-fliser .flere-en a{display:inline-flex;align-items:center;min-height:40px}
