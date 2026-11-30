@@ -236,7 +236,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/browse/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/submit/</loc>
@@ -1074,7 +1074,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/advent-calendars/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1102,7 +1102,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/de/adventskalender/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1144,7 +1144,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/fi/joulukalenteri/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1189,7 +1189,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/us/12-days-of-christmas-giveaways/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/c/us/christmas-giveaways/</loc>
@@ -2263,7 +2263,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/julegaveideer/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/julklappstips/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/da/julegaveideer/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/julegaveideer/"/>
@@ -2274,19 +2274,19 @@
   </url>
   <url>
     <loc>https://giveowl.com/julekalendere-til-kjops/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/de/adventskalender-kaufen/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/de/ratgeber/lego-adventskalender-2026/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/de/ratgeber/spielzeug-adventskalender-2026/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/guide/chocolate-advent-calendars-uk-2026/</loc>
@@ -2294,11 +2294,11 @@
   </url>
   <url>
     <loc>https://giveowl.com/guide/toy-advent-calendars-us-2026/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/christmas-gifts-uk/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/julklappstips/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/da/julegaveideer/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/julegaveideer/"/>
@@ -2320,11 +2320,11 @@
   </url>
   <url>
     <loc>https://giveowl.com/advent-calendars-us/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/christmas-gifts-us/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/julklappstips/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/da/julegaveideer/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/julegaveideer/"/>
@@ -2376,6 +2376,10 @@
   <url>
     <loc>https://giveowl.com/e/hertz-bilutleie--hertz-adventskalender--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/upm-bonvesta--upm-bonvestan-adventtikalenteri--2026/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/lyd-og-bilde--l-b-adventskalender--2026/</loc>
@@ -2604,6 +2608,10 @@
   <url>
     <loc>https://giveowl.com/e/hockey-espana--calendario-de-adviento-2026-de-hockey-espana--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/trimexa-dealdoktor--dealdoktor-adventskalender--2026/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/dotique--dotique-advent-calendar--2026/</loc>
@@ -3054,6 +3062,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/seven-network-sunrise-all-accor--sunrise-all-accor-12-days-of-christmas-giveaways--2026/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/associacao-do-premio-nacional-de-literatura-juvenil-ferreira-de-castro--45-o-premio-de-literatura-juvenil-ferreira-de-castro-1-000-por-escalao-e-modalidade-jovens--2026/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -3116,6 +3128,10 @@
   <url>
     <loc>https://giveowl.com/e/ferrero-deutschland--ferrero-rocher-vergolde-dein-weihnachten--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/penguin-random-house--prh-a-book-lovers-holiday-giveaway--2026/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/the-harbour-chandler--win-your-fishlist-1000-giveaway--2026/</loc>
@@ -3372,6 +3388,10 @@
   <url>
     <loc>https://giveowl.com/e/koho--koho-iphone-duo-weekly-draw--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/central-radio-north-west--central-radio-preston-christmas-on-ice-family-passes--2026/</loc>
+    <lastmod>2026-11-30</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/stix-golf--stix-holiday-giveaway-p02-perform-club-set--2026/</loc>
