@@ -373,6 +373,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -475,6 +476,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -509,6 +511,25 @@
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
     <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
+  </url>
+  <url>
+    <loc>https://giveowl.com/c/ca/advent-calendars/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/julkalender/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://giveowl.com/c/fi/joulukalenteri/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/advent-calendars/"/>
   </url>
   <url>
     <loc>https://giveowl.com/c/ch/</loc>
@@ -549,6 +570,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -595,6 +617,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -697,6 +720,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -771,6 +795,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -929,6 +954,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1115,6 +1141,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1124,7 +1151,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/no/julekalender/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1133,6 +1160,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1151,6 +1179,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1169,6 +1198,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1178,7 +1208,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/se/julkalender/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1187,6 +1217,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1205,6 +1236,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1223,6 +1255,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/advent-calendar-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/advent-calendars/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/advent-calendars/"/>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/advent-calendars/"/>
@@ -1240,11 +1273,11 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/us/12-days-of-christmas-giveaways/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/c/us/christmas-giveaways/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/christmas-giveaways/"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/christmas-competitions/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/christmas-competitions/"/>
@@ -1657,7 +1690,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/no/daily/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/daily/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/daily/"/>
@@ -1676,7 +1709,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/se/daily/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/daily/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/daily/"/>
@@ -1742,7 +1775,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/dagens-luker/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/todays-doors/</loc>
@@ -1764,7 +1797,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/nb/guide/beste-julekalendere-2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/beste-julekalendere-2026/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/de/ratgeber/beste-online-adventskalender-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/julkalendrar-2026/"/>
@@ -1825,7 +1858,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/de/ratgeber/beste-online-adventskalender-2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/beste-julekalendere-2026/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/de/ratgeber/beste-online-adventskalender-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/julkalendrar-2026/"/>
@@ -1975,7 +2008,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/sv/guide/julkalendrar-2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/beste-julekalendere-2026/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/de/ratgeber/beste-online-adventskalender-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/julkalendrar-2026/"/>
@@ -1985,7 +2018,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/da/guide/julekalendere-2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/beste-julekalendere-2026/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/de/ratgeber/beste-online-adventskalender-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/julkalendrar-2026/"/>
@@ -2703,10 +2736,6 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://giveowl.com/e/emporia-malmo--emporias-digitala-julkalender--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
     <loc>https://giveowl.com/e/fargeland--fargelands-julekalender--2026/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -2716,10 +2745,6 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/goldinvest-edelmetalle--goldinvest-adventskalender--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://giveowl.com/e/guldviva--guldvivas-julkalender--2026-se/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -2759,8 +2784,8 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://giveowl.com/e/kalle-anka-story-house-egmont--kalle-ankas-julkalender--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://giveowl.com/e/kino-dk--kino-dk-julekalender-2026-gaet-filmen-og-vind-praemier-hver-dag--2026/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/motor-presse-klettern--klettern-adventskalender--2026/</loc>
@@ -2773,6 +2798,10 @@
   <url>
     <loc>https://giveowl.com/e/ledsa--ledsas-julekalender-2026--2026/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/lendo-as--lendos-julekalender-2026-vinn-1-000-kr-i-dagens-luke--2026/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/lifestylehotels--lifestylehotels-adventkalender-2026-tagliche-hotelaufenthalte-und-uberraschungen--2026/</loc>
@@ -2793,6 +2822,10 @@
   <url>
     <loc>https://giveowl.com/e/mick-george--mick-george-advent-calendar-competition--2026/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/les-services-milesopedia-inc--milesopedia-advent-calendar-2026-win-40-000-aeroplan-points--2026/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/miniso-uk-kouriten-limited--miniso-uk-digital-advent-calendar-2026-24-doors-instant-prizes-and-a-christmas-hamper-draw--2026/</loc>
@@ -2843,10 +2876,6 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
-    <loc>https://giveowl.com/e/oobo-tupperware--tupperware-adventskalender-2026-5-direktvinnare-varje-dag--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
     <loc>https://giveowl.com/e/vibholm--vibholm-julekalender--2026/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -2856,10 +2885,6 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/positec-uk-ireland-limited-worx--worx-advent-calendar-2026-24-days-24-prizes--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://giveowl.com/e/xrundan--xrundans-julkalender-2026-dagligt-julquiz-med-tre-vinnare-varje-dag--2026/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -2915,10 +2940,6 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
-    <loc>https://giveowl.com/e/land-tidningen--lands-julkalender--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
     <loc>https://giveowl.com/e/norges-brannvesen-lokale-brannvesen--brannvesenets-julekalender--2026/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
@@ -2932,10 +2953,6 @@
   </url>
   <url>
     <loc>https://giveowl.com/e/the-english-home-chelsea-magazine-company--the-english-home-12-days-of-christmas-giveaways--2026/</loc>
-    <lastmod>2026-12-01</lastmod>
-  </url>
-  <url>
-    <loc>https://giveowl.com/e/first-camp--first-camp-julkalender-2026--2026-se/</loc>
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
@@ -3233,6 +3250,10 @@
   <url>
     <loc>https://giveowl.com/e/smilodox--smilodox-black-friday-gewinnspiel-audi-q3--2026-de/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/dakota-news-now-ksfy-kdlt--dakota-news-now-12-days-of-giveaways--2026/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/beds4u--beds4u-christmas-giveaway--2026/</loc>
@@ -3557,6 +3578,10 @@
   <url>
     <loc>https://giveowl.com/e/conagra-brands-hallmark-media--orville-redenbacher-s-x-hallmark-channel-snack-watch-and-win-sweepstakes--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/pepsi-cola-company--pepsi-x-christmas-spectacular-starring-the-radio-city-rockettes-sweepstakes--2026/</loc>
+    <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/talking-rain-sparkling-ice--sparkling-ice-fuel-your-holidays-sweepstakes--2026/</loc>
