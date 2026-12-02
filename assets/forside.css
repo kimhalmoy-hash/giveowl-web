@@ -248,3 +248,7 @@ footer.site .fotland .fl-grid a{white-space:nowrap}
 .fs-radvindu.kan-v .fs-pil-v,.fs-radvindu.kan-h .fs-pil-h{display:flex}
 .fs-pil:focus-visible{outline:3px solid var(--oransje,#F7931E);outline-offset:2px}
 .fs-kropp h3{overflow-wrap:break-word;hyphens:manual}
+
+/* G-033 (2026-12-02): «Se alle» in the red/green season band had white text on a white button (the .fs-alle background rule at the end of the file beat the band's own button style). Dark text on the white button. */
+.fs-sesong .fs-alle{color:var(--fs-ink,#14213D);background:#fff;border-color:#fff}
+.fs-sesong .fs-alle:hover{background:var(--fs-ink,#14213D);color:#fff;border-color:#fff}

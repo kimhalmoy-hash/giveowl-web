@@ -271,3 +271,79 @@
     });
   } catch (e) {}
 })();
+
+// G-041 (2026-12-02): the page must stay right even when a nightly build is missing. In the browser only (static HTML, title and H1 are not touched):
+// open cards whose deadline is before today's Europe/Oslo date get «Ended» instead of «Open», are dimmed and moved to the end of their list
+// (hidden on /dagens-luker/ and /todays-doors/), and are taken out of the number boxes and the «Open now» heading count.
+// On the two «today's doors» pages the door number in the H1 is recomputed from today's date (1–24 December).
+(function () {
+  try {
+    var idag; try { idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { return; }
+    var L = (document.documentElement.getAttribute('lang') || 'en').split('-')[0];
+    var END = { nb: 'Avsluttet', da: 'Afsluttet', sv: 'Avslutad', de: 'Beendet', en: 'Ended', fi: 'Päättynyt', fr: 'Terminé', es: 'Finalizado', it: 'Concluso', nl: 'Afgelopen', pl: 'Zakończony', pt: 'Encerrado', tr: 'Sona erdi', ja: '終了', ko: '종료', zh: '已结束', hi: 'समाप्त', id: 'Berakhir', ar: 'انتهت', cs: 'Ukončeno' };
+    var dagensSide = /^\/(dagens-luker|todays-doors)\/$/.test(location.pathname);
+    var kort = document.querySelectorAll('article.oppf[data-slutt]'), antall = 0, forste = null;
+    Array.prototype.forEach.call(kort, function (a) {
+      var sl = a.getAttribute('data-slutt'); var apen = a.querySelector('.tag.apen');
+      if (!sl || !apen || sl >= idag) return;
+      var liste = a.parentNode;
+      if (dagensSide) { a.hidden = true; a.style.display = 'none'; return; }
+      apen.className = 'tag slutt'; apen.textContent = END[L] || END.en; a.style.opacity = '.6'; a.setAttribute('data-avsluttet', '1');
+      var h = liste && liste.previousElementSibling; if (h && h.classList && h.classList.contains('delthode')) { var s = h.querySelector('.ant'); if (s && /^\d+$/.test(s.textContent)) s.textContent = Math.max(0, Number(s.textContent) - 1); }
+      if (liste && liste.classList.contains('oppfliste')) liste.appendChild(a);
+      antall++;
+    });
+    if (antall) {
+      var tall = document.querySelector('.hub-tall');
+      if (tall) { var bs = tall.querySelectorAll(':scope > a b, :scope > div.hub-tom b');
+        [0, 1].forEach(function (i) { var b = bs[i]; if (b && /^\d+$/.test(b.textContent)) { var n = Math.max(0, Number(b.textContent) - antall); b.textContent = n; if (!n && b.parentNode.tagName === 'A') { b.parentNode.removeAttribute('href'); b.parentNode.classList.add('hub-tom'); } } }); }
+    }
+    if (dagensSide && /^2026-12-(0[1-9]|1\d|2[0-4])$/.test(idag)) {
+      var h1 = document.querySelector('main h1'), dag = String(Number(idag.slice(8)));
+      if (h1 && /\d{1,2}\s*$/.test(h1.textContent)) h1.textContent = h1.textContent.replace(/\d{1,2}(\s*)$/, dag + '$1');
+    }
+  } catch (e) {}
+})();
+
+// G-048 (2026-12-02): logo is never machine-translated («Gi ugle»), and a «skip to content» link is the first focusable element (added here so no page needs a rebuild).
+(function () {
+  try {
+    Array.prototype.forEach.call(document.querySelectorAll('a.logo'), function (l) { l.setAttribute('translate', 'no'); });
+    var m = document.querySelector('main'); if (!m || !document.body || document.querySelector('.hopp-til-innhold')) return;
+    if (!m.id) m.id = 'hovedinnhold'; if (!m.hasAttribute('tabindex')) m.setAttribute('tabindex', '-1');
+    var T = { nb: 'Hopp til innhold', da: 'Hop til indhold', sv: 'Hoppa till innehåll', de: 'Zum Inhalt springen', en: 'Skip to content', fi: 'Siirry sisältöön', fr: 'Aller au contenu', es: 'Saltar al contenido', it: 'Vai al contenuto', nl: 'Naar de inhoud', pl: 'Przejdź do treści', pt: 'Ir para o conteúdo', tr: 'İçeriğe geç', ja: '本文へ移動', ko: '본문으로 이동', zh: '跳到内容', hi: 'सामग्री पर जाएँ', id: 'Lewati ke konten', ar: 'انتقل إلى المحتوى', cs: 'Přeskočit na obsah' };
+    var a = document.createElement('a'); a.className = 'hopp-til-innhold'; a.href = '#' + m.id;
+    a.textContent = T[(document.documentElement.getAttribute('lang') || 'en').split('-')[0]] || T.en;
+    document.body.insertBefore(a, document.body.firstChild);
+  } catch (e) {}
+})();
+
+// G-040 / G-041 (2026-12-02): /e/ pages get the same deadline badge as the lists («Frist i dag», «i morgen», «om X dager») next to «Open»,
+// and an open entry whose deadline has passed (stale build) is shown as ended. The build puts data-frist on the article of an open entry.
+(function () {
+  try {
+    var a = document.querySelector('article.oppf.stor[data-frist]'); if (!a) return;
+    var tags = a.querySelector('.tags'), apen = a.querySelector('.tag.apen'); if (!tags || !apen) return;
+    var L = (document.documentElement.getAttribute('lang') || 'en').split('-')[0];
+    var idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    var sl = a.getAttribute('data-frist'), n = Math.round((Date.parse(sl + 'T12:00:00Z') - Date.parse(idag + 'T12:00:00Z')) / 864e5);
+    var END = { nb: 'Avsluttet', da: 'Afsluttet', sv: 'Avslutad', de: 'Beendet', en: 'Ended', fi: 'Päättynyt', fr: 'Terminé', es: 'Finalizado', it: 'Concluso', nl: 'Afgelopen', pl: 'Zakończony', pt: 'Encerrado', tr: 'Sona erdi', ja: '終了', ko: '종료', zh: '已结束', hi: 'समाप्त', id: 'Berakhir', ar: 'انتهت', cs: 'Ukončeno' };
+    if (n < 0) { apen.className = 'tag slutt'; apen.textContent = END[L] || END.en; return; }
+    if (n > 7) return;
+    var rtf = new Intl.RelativeTimeFormat(document.documentElement.getAttribute('lang') || 'en', { numeric: 'auto' }), dt = { textContent: a.getAttribute('data-frist-lab') || '' };
+    var tekst = rtf.format(n, 'day'); tekst = n <= 1 && dt.textContent ? dt.textContent.trim() + ' ' + tekst : tekst.charAt(0).toUpperCase() + tekst.slice(1);
+    var s = document.createElement('span'); s.className = 'tag ' + (n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); s.textContent = tekst; apen.parentNode.insertBefore(s, apen.nextSibling);
+  } catch (e) {}
+})();
+
+// G-040 (2026-12-02): the prize value in brackets is not repeated when the prize text already contains the same amount («… (ca. 15 000 kr) (15 000 kr)»).
+// Done in the browser: the static text is unchanged (the unique-word count of the /e/ page decides its indexing).
+(function () {
+  try {
+    var num = function (t) { return (String(t || '').match(/\d[\d.,'’\u00a0\u202f ]*\d|\d/g) || []).map(function (x) { return x.replace(/\D/g, ''); }).filter(function (x) { return x.length >= 2; }); };
+    Array.prototype.forEach.call(document.querySelectorAll('dd .verdi'), function (v) {
+      var dd = v.parentNode, tekst = ''; Array.prototype.forEach.call(dd.childNodes, function (n) { if (n !== v && !(n.nodeType === 1 && n.classList.contains('verdi'))) tekst += n.textContent; });
+      var a = num(v.textContent), t = num(tekst); if (a.length && a.every(function (x) { return t.indexOf(x) >= 0; })) v.hidden = true;
+    });
+  } catch (e) {}
+})();
