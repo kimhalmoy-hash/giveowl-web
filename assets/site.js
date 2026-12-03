@@ -187,17 +187,31 @@
   }
 })();
 // nav 2026-10-29: country picker (details.landmeny) – search filter, close on outside click / Escape. Works without JS (plain links).
+// G-049 (Claude 3.12): the language menu (details.landvelger) closes the same way, and opening one menu closes the other.
+// G-052 (Claude 3.12): the search also matches the country's name in every site language, in its own language, in English and the code, without accents.
 (function () {
-  var m = document.querySelectorAll('details.landmeny'); if (!m.length) return;
+  var m = document.querySelectorAll('details.landmeny, details.landvelger'); if (!m.length) return;
   function lukk(unntak) { for (var i = 0; i < m.length; i++) if (m[i] !== unntak) m[i].open = false; }
   document.addEventListener('click', function (e) { for (var i = 0; i < m.length; i++) if (m[i].open && !m[i].contains(e.target)) m[i].open = false; });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { for (var i = 0; i < m.length; i++) if (m[i].open) { m[i].open = false; m[i].querySelector('summary').focus(); } } });
+  var norm = function (t) { t = String(t || '').toLowerCase(); try { t = t.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) {} return t.replace(/ø/g, 'o').replace(/æ/g, 'ae').replace(/å/g, 'a').replace(/ß/g, 'ss'); };
+  var SPR = ['en', 'nb', 'da', 'sv', 'fi', 'de', 'fr', 'es', 'it', 'nl', 'pl', 'pt', 'cs', 'tr', 'ja', 'ko', 'zh', 'hi', 'id', 'ar'];
+  var EGET = { NO: 'nb', SE: 'sv', DK: 'da', FI: 'fi', IS: 'is', DE: 'de', AT: 'de', CH: 'de', FR: 'fr', BE: 'nl', NL: 'nl', ES: 'es', MX: 'es', IT: 'it', PT: 'pt', BR: 'pt', PL: 'pl', CZ: 'cs', TR: 'tr', JP: 'ja', KR: 'ko', IN: 'hi', ID: 'id', AE: 'ar', SA: 'ar' };
+  var EKSTRA = { NO: 'noreg norwegen', GB: 'uk england storbritannia great britain', US: 'usa amerika america', AE: 'uae emiratene', CZ: 'tsjekkia czech republic' };
+  var navnFor = function (cc) { var l = [cc, EKSTRA[cc] || ''], spr = SPR.concat(EGET[cc] ? [EGET[cc]] : []);
+    if (window.Intl && Intl.DisplayNames) for (var i = 0; i < spr.length; i++) { try { l.push(new Intl.DisplayNames([spr[i]], { type: 'region' }).of(cc)); } catch (e) {} }
+    return norm(l.join(' ')); };
   Array.prototype.forEach.call(m, function (d) {
+    d.addEventListener('toggle', function () { if (d.open) lukk(d); });
     var s = d.querySelector('.lm-sok'), ingen = d.querySelector('.lm-ingen'); if (!s) return;
     s.hidden = false;
-    d.addEventListener('toggle', function () { if (d.open) { lukk(d); if (window.matchMedia('(min-width:700px)').matches) s.focus(); } });
+    var beriket = false;
+    var berik = function () { if (beriket) return; beriket = true;
+      Array.prototype.forEach.call(d.querySelectorAll('.lm-gruppe li > a[href^="/c/"]'), function (a) { var cc = (a.getAttribute('href').match(/^\/c\/([a-z]{2})\//) || [])[1]; a.setAttribute('data-sok', norm(a.getAttribute('data-sok') || '') + (cc ? ' ' + navnFor(cc.toUpperCase()) : '')); }); };
+    d.addEventListener('toggle', function () { if (d.open) { berik(); if (window.matchMedia('(min-width:700px)').matches) s.focus(); } });
     s.addEventListener('input', function () {
-      var q = s.value.trim().toLowerCase(), n = 0;
+      berik();
+      var q = norm(s.value.trim()), n = 0;
       Array.prototype.forEach.call(d.querySelectorAll('.lm-gruppe'), function (g) {
         var synlig = 0;
         Array.prototype.forEach.call(g.querySelectorAll('li'), function (li) { var a = li.firstChild, ok = !q || (a.getAttribute('data-sok') || '').indexOf(q) >= 0; li.hidden = !ok; if (ok) synlig++; });
@@ -341,9 +355,37 @@
 (function () {
   try {
     var num = function (t) { return (String(t || '').match(/\d[\d.,'’\u00a0\u202f ]*\d|\d/g) || []).map(function (x) { return x.replace(/\D/g, ''); }).filter(function (x) { return x.length >= 2; }); };
-    Array.prototype.forEach.call(document.querySelectorAll('dd .verdi'), function (v) {
+    Array.prototype.forEach.call(document.querySelectorAll('dd .verdi, .radpremie .verdi'), function (v) { /* G-040 rest (3.12): compact rows too */
       var dd = v.parentNode, tekst = ''; Array.prototype.forEach.call(dd.childNodes, function (n) { if (n !== v && !(n.nodeType === 1 && n.classList.contains('verdi'))) tekst += n.textContent; });
       var a = num(v.textContent), t = num(tekst); if (a.length && a.every(function (x) { return t.indexOf(x) >= 0; })) v.hidden = true;
+    });
+  } catch (e) {}
+})();
+
+// G-053 (Claude 3.12): compact rows (after the first 12 cards) get the same deadline badge as the cards («Om 3 døgn», «Frist i dag»).
+// G-055 (3.12): the breadcrumb's «GiveOwl» is never machine-translated; a logo that fails to load falls back to the organiser's initials.
+(function () {
+  try {
+    var L = document.documentElement.getAttribute('lang') || 'en';
+    var idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    var rtf = null; try { rtf = new Intl.RelativeTimeFormat(L, { numeric: 'auto' }); } catch (e) {}
+    if (rtf) Array.prototype.forEach.call(document.querySelectorAll('.radliste li[data-slutt]'), function (li) {
+      if (li.getAttribute('data-pyntet')) return; li.setAttribute('data-pyntet', '1');
+      var sl = li.getAttribute('data-slutt'), n = Math.round((Date.parse(sl + 'T12:00:00Z') - Date.parse(idag + 'T12:00:00Z')) / 864e5), info = li.querySelector('.radinfo');
+      if (!info || n < 0 || n > 7) return;
+      var lab = li.getAttribute('data-frist-lab') || '', t = rtf.format(n, 'day');
+      var b = document.createElement('span'); b.className = 'tag ' + (n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke');
+      b.textContent = n <= 1 && lab ? lab + ' ' + t : t.charAt(0).toUpperCase() + t.slice(1);
+      info.insertBefore(b, info.firstChild);
+    });
+    // G-055: Spanish pages write 4-digit amounts with a dot like the prize texts («2.800 €», not «2800 €»); shown text only, static HTML unchanged.
+    if (/^es\b/.test(L)) Array.prototype.forEach.call(document.querySelectorAll('.verdi, .tag.premie'), function (v) { v.textContent = v.textContent.replace(/(^|[^\d.,])(\d)(\d{3})(?=\s?(€|EUR|\$|MXN))/g, '$1$2.$3'); });
+    Array.prototype.forEach.call(document.querySelectorAll('.sti > a:first-child'), function (a) { if (/^\s*GiveOwl\s*$/.test(a.textContent)) a.setAttribute('translate', 'no'); });
+    var init = function (img) { var alt = String(img.getAttribute('alt') || '').replace(/\s+logo$/i, '').trim(); if (!alt) return;
+      var w = alt.replace(/[^\p{L}\p{N} ]/gu, ' ').trim().split(/\s+/), t = (w.length > 1 && w[1].length > 2 ? w[0].charAt(0) + w[1].charAt(0) : w[0].slice(0, 2)).toUpperCase();
+      var s = document.createElement('span'); s.className = 'logo-init'; s.setAttribute('aria-hidden', 'true'); s.textContent = t; img.replaceWith(s); };
+    Array.prototype.forEach.call(document.querySelectorAll('.arrlogo img, .ikon.logo img'), function (img) {
+      if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) init(img); else img.addEventListener('error', function () { init(img); });
     });
   } catch (e) {}
 })();

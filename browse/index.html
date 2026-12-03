@@ -245,6 +245,7 @@ footer.merknad #lenker a{display:inline-block;padding:13px 4px;margin-top:-13px;
 [dir=rtl] body{font-family:system-ui,"Segoe UI","Noto Sans Arabic",Roboto,sans-serif}
 /* long words (de, fi) */
 h1,h2,h3,.kort h3,.innst-rad,.chip,.merkelapp,.fane,nav.bunn button span{overflow-wrap:anywhere;hyphens:auto}
+h1,h2,h3,.kort h3{hyphens:manual;overflow-wrap:break-word} /* G-051 (Claude 3.12): no «kon-kurranse» splits in titles */
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <script>if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')) addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){});});</script>
