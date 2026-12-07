@@ -200,7 +200,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/fi/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://giveowl.com/"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://giveowl.com/nb/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://giveowl.com/es/"/>
@@ -847,7 +847,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/ie/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
@@ -1295,7 +1295,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/fi/joulukalenteri/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1349,7 +1349,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/us/christmas-giveaways/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/christmas-giveaways/"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/christmas-competitions/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/christmas-competitions/"/>
@@ -1762,7 +1762,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/fi/daily/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/daily/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/daily/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/daily/"/>
@@ -2589,7 +2589,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/guide/christmas-giveaways-2026/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://giveowl.com/nl/gids/kerstwinacties-2026-nederland-belgie/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/julekonkurranser-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/jultavlingar-2026/"/>
@@ -3318,6 +3318,10 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/pelaajatcom-esports-oy-jyvaskyla--pelaajat-comin-joulukalenteri-2026-etsi-erot-ja-voita-pelipalkintoja--2026/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/holidaypirates-gmbh-urlaubspiraten-berlin--urlaubspiraten-adventskalender-2026-jeden-tag-eine-reise-oder-einen-reisegutschein-gewinne--2026/</loc>
     <lastmod>2026-12-07</lastmod>
   </url>
@@ -3488,6 +3492,10 @@
   <url>
     <loc>https://giveowl.com/e/the-mediterranean-dish--the-mediterranean-dish-12-days-of-christmas-giveaway--2026/</loc>
     <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/nelumbi-eric-monkhouse-dba-nelumbi-kentfield-ca--nelumbi-christmas-giveaway-495-in-lotus-gifts--2026/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/visit-leicester--visit-leicester-christmas-giveaway-two-festive-prize-packages--2026/</loc>
@@ -3850,6 +3858,10 @@
     <lastmod>2026-11-30</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/fanpass-55-rush-inc-toronto--fanpass-12-days-of-giveaways-music-prize-bundles-and-concert-tickets--2026/</loc>
+    <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/speedy-france-sas--le-grand-jeu-de-noel-speedy--2026/</loc>
     <lastmod>2026-12-05</lastmod>
   </url>
@@ -4032,6 +4044,10 @@
   <url>
     <loc>https://giveowl.com/e/jade-leaf--jade-leaf-matcha-gold-tin-sweepstakes--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/foreverwick-candle--foreverwick-candle-holiday-2026-diamond-giveaway--2026/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/chattem-opella-icyhot--icyhot-winter-recovery-sweepstakes-2000-spa-credit--2026/</loc>
