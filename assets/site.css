@@ -485,7 +485,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible,select:focus-visible,
 /* G-055 (3.12): logo fallback with initials when the logo image fails to load */
 .logo-init{display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;color:var(--natt-2,#2B3A7A);background:#EEF0F8;border-radius:8px;width:100%;height:100%;min-width:32px;min-height:32px}
 /* G-080 (2026-12-08): readable text column on guide pages (~68 characters, 17px body text). CSS only. */
-article.guide{max-width:68ch;margin-left:auto;margin-right:auto;font-size:17px}
+article.guide{max-width:680px;margin-left:auto;margin-right:auto;font-size:17px} /* G-080 rest (Claude 9.12): 68ch was 794 px in this font (80–89 chars/line); 680 px ≈ 65–72 */
 /* G-082 (2026-12-08): number boxes on country pages must not overflow on narrow screens (e.g. «Teilnahmeschluss» at 375 px). */
-main.side .fs-tall>*{min-width:0;overflow-wrap:anywhere;hyphens:auto}
-main.side .fs-tall span{overflow-wrap:anywhere;hyphens:auto}
+main.side .fs-tall>*{min-width:0;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+main.side .fs-tall span{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+/* G-082 rest (Claude 9.12): «anywhere» split «Teilnahmeschl|uss» without a hyphen. Under 400 px a box with data-kort shows the short label
+   (the full label stays in the HTML for screen readers and search). */
+@media (max-width:400px){
+  main.side .fs-tall span[data-kort]{font-size:0 !important}
+  main.side .fs-tall span[data-kort]::before{content:attr(data-kort);font-size:12px}
+  main.side .fs-tall>a span[data-kort]::after{font-size:12px}
+}
+/* G-086 (Claude 9.12): number boxes with 0 («0 Åpner snart») are hidden and the others share the row (flex instead of a fixed 4/3-column grid). */
+main.side .fs-tall.hub-tall{display:flex;flex-wrap:wrap}
+main.side .fs-tall.hub-tall>*{flex:1 1 0}
+main.side .fs-tall.hub-tall>.hub-null{display:none}
+@media (max-width:760px){ main.side .fs-tall.hub-tall>.hub-topp{flex-basis:100%} }

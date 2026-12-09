@@ -259,6 +259,13 @@
 // Claude G-006/G-007/G-003 (2026-11-29): list cards on /c/ pages. The build puts data-slutt/data-start/data-int on each card;
 // here they get «Frist i dag» (red) / «i morgen» / «om X dager», the prize value as a badge, a «Se konkurransen» line
 // (the whole card is clickable through its title link) and «In English» on worldwide entries. No JS: the card is as before.
+// G-087 (Claude 9.12): one wording for deadlines on cards, rows and /e/ pages, the same as the front page: «4 dager igjen» (not «Om 4 døgn», which reads like a start).
+// n <= 1 keeps «Frist i dag» / «Frist i morgen». Languages not listed keep Intl.RelativeTimeFormat.
+var GO_IGJEN = function (n, L, rtf) {
+  var k = String(L || 'en').split('-')[0], T = { nb: '# dager igjen', no: '# dager igjen', nn: '# dagar att', da: '# dage tilbage', sv: '# dagar kvar', de: 'Noch # Tage', es: 'Quedan # días', fi: '# päivää jäljellä', en: '# days left' };
+  if (n >= 2 && T[k]) return T[k].replace('#', n);
+  var t = rtf ? rtf.format(n, 'day') : String(n); return t.charAt(0).toUpperCase() + t.slice(1);
+};
 (function () {
   try {
     var kort = document.querySelectorAll('article.oppf[data-slutt], article.oppf[data-start], article.oppf[data-int]');
@@ -278,7 +285,7 @@
       var sl = a.getAttribute('data-slutt'), st = a.getAttribute('data-start'), apen = !st || dager(st) <= 0;
       if (sl && apen && rtf) { var n = dager(sl);
         if (n >= 0 && n <= 7) { var dt = a.querySelector('dl dt'); var frist = dt ? dt.textContent.trim() : '';
-          merke(n <= 1 && frist ? frist + ' ' + rtf.format(n, 'day') : stor(rtf.format(n, 'day')), n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); } }
+          merke(n <= 1 && frist ? frist + ' ' + rtf.format(n, 'day') : GO_IGJEN(n, L, rtf), n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); } }
       var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + v.textContent.replace(/^\s*\(|\)\s*$/g, ''), 'premie'); b.setAttribute('aria-hidden', 'true'); }
       if (a.getAttribute('data-int') && k2 !== 'en') { merke('🌍 ' + (ENG[k2] || 'English'), 'engelsk'); var h = a.querySelector('h3'); if (h) h.setAttribute('lang', 'en'); }
       if (lenke) { var se = document.createElement('p'); se.className = 'oppf-se'; se.setAttribute('aria-hidden', 'true'); se.textContent = (SE[k2] || SE.en) + (document.documentElement.dir === 'rtl' ? ' ←' : ' →'); a.appendChild(se); a.classList.add('oppf-klikk'); }
@@ -310,7 +317,7 @@
     if (antall) {
       var tall = document.querySelector('.hub-tall');
       if (tall) { var bs = tall.querySelectorAll(':scope > a b, :scope > div.hub-tom b');
-        [0, 1].forEach(function (i) { var b = bs[i]; if (b && /^\d+$/.test(b.textContent)) { var n = Math.max(0, Number(b.textContent) - antall); b.textContent = n; if (!n && b.parentNode.tagName === 'A') { b.parentNode.removeAttribute('href'); b.parentNode.classList.add('hub-tom'); } } }); }
+        [0, 1].forEach(function (i) { var b = bs[i]; if (b && /^\d+$/.test(b.textContent)) { var n = Math.max(0, Number(b.textContent) - antall); b.textContent = n; if (!n) b.parentNode.classList.add('hub-null'); /* G-086 */ if (!n && b.parentNode.tagName === 'A') { b.parentNode.removeAttribute('href'); b.parentNode.classList.add('hub-tom'); } } }); }
     }
     if (dagensSide && /^2026-12-(0[1-9]|1\d|2[0-4])$/.test(idag)) {
       var h1 = document.querySelector('main h1'), dag = String(Number(idag.slice(8)));
@@ -345,7 +352,7 @@
     if (n < 0) { apen.className = 'tag slutt'; apen.textContent = END[L] || END.en; return; }
     if (n > 7) return;
     var rtf = new Intl.RelativeTimeFormat(document.documentElement.getAttribute('lang') || 'en', { numeric: 'auto' }), dt = { textContent: a.getAttribute('data-frist-lab') || '' };
-    var tekst = rtf.format(n, 'day'); tekst = n <= 1 && dt.textContent ? dt.textContent.trim() + ' ' + tekst : tekst.charAt(0).toUpperCase() + tekst.slice(1);
+    var tekst = rtf.format(n, 'day'); tekst = n <= 1 && dt.textContent ? dt.textContent.trim() + ' ' + tekst : GO_IGJEN(n, L, rtf);
     var s = document.createElement('span'); s.className = 'tag ' + (n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); s.textContent = tekst; apen.parentNode.insertBefore(s, apen.nextSibling);
   } catch (e) {}
 })();
@@ -375,11 +382,11 @@
       if (!info || n < 0 || n > 7) return;
       var lab = li.getAttribute('data-frist-lab') || '', t = rtf.format(n, 'day');
       var b = document.createElement('span'); b.className = 'tag ' + (n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke');
-      b.textContent = n <= 1 && lab ? lab + ' ' + t : t.charAt(0).toUpperCase() + t.slice(1);
+      b.textContent = n <= 1 && lab ? lab + ' ' + t : GO_IGJEN(n, L, rtf);
       info.insertBefore(b, info.firstChild);
     });
     // G-055: Spanish pages write 4-digit amounts with a dot like the prize texts («2.800 €», not «2800 €»); shown text only, static HTML unchanged.
-    if (/^es\b/.test(L)) Array.prototype.forEach.call(document.querySelectorAll('.verdi, .tag.premie'), function (v) { v.textContent = v.textContent.replace(/(^|[^\d.,])(\d)(\d{3})(?=\s?(€|EUR|\$|MXN))/g, '$1$2.$3'); });
+    if (/^es\b/.test(L)) Array.prototype.forEach.call(document.querySelectorAll('.verdi, .tag.premie'), function (v) { v.textContent = v.textContent.replace(/(^|[^\d.,])(\d)(\d{3})(?=\s?(€|EUR|\$|US\$|MXN|£|GBP))/g /* G-088 (9.12): also «2129 US$» */, '$1$2.$3'); });
     Array.prototype.forEach.call(document.querySelectorAll('.sti > a:first-child'), function (a) { if (/^\s*GiveOwl\s*$/.test(a.textContent)) a.setAttribute('translate', 'no'); });
     var init = function (img) { var alt = String(img.getAttribute('alt') || '').replace(/\s+logo$/i, '').trim(); if (!alt) return;
       var w = alt.replace(/[^\p{L}\p{N} ]/gu, ' ').trim().split(/\s+/), t = (w.length > 1 && w[1].length > 2 ? w[0].charAt(0) + w[1].charAt(0) : w[0].slice(0, 2)).toUpperCase();
