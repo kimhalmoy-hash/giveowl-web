@@ -6,7 +6,7 @@
   <atom:link href="https://giveowl.com/c/dk/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Hver konkurrence linker til arrangørens officielle betingelser. GiveOwl indsamler aldrig dine svar.</description>
   <language>da</language>
-  <lastBuildDate>Sat, 12 Dec 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 08:00:00 GMT</lastBuildDate>
   <item>
     <title>O'Skin julekalender 2026: dagens præmie bag hver låge – O'Skin Clinic ApS (Kolding)</title>
     <link>https://giveowl.com/e/o-skin-clinic-aps-kolding--o-skin-julekalender-2026-dagens-praemie-bag-hver-lage--2026/</link>
@@ -78,14 +78,6 @@
     <enclosure url="https://giveowl.com/og/4d20b10bafec.jpg" type="image/jpeg" length="0"/>
     <pubDate>Sun, 06 Dec 2026 08:00:00 GMT</pubDate>
     <description>Præmie: Én præmie per låge, 1.–24. december (præmien vises i den enkelte låge). Frist: 24. december 2026. Åbn dagens låge på trykfolie.dk/julekalender og skriv navn og e-mail i formularen – én deltagelse per låge, lågen er kun åben på sin egen dato. Gratis, intet køb. Bemærk: præmien afhentes i Ikast eller sendes mod at vinderen selv betaler fragten</description>
-  </item>
-  <item>
-    <title>MAMMA MIA! 12 Days of Christmas Prize Draw 2026 – Littlestar Services Ltd (MAMMA MIA! the musical)</title>
-    <link>https://giveowl.com/e/littlestar-services-ltd-mamma-mia-the-musical--mamma-mia-12-days-of-christmas-prize-draw--2026/</link>
-    <guid isPermaLink="true">https://giveowl.com/e/littlestar-services-ltd-mamma-mia-the-musical--mamma-mia-12-days-of-christmas-prize-draw--2026/</guid>
-    <enclosure url="https://giveowl.com/og/e205f10b6e77.jpg" type="image/jpeg" length="0"/>
-    <pubDate>Fri, 04 Dec 2026 08:00:00 GMT</pubDate>
-    <description>Præmie: 11 daily prize draws, each a MAMMA MIA! bundle (e.g. hoodie, drawstring bag and water bottle; vinyl and soundtrack CDs; posters signed by West End and tour cast members; movie DVDs; Korres gift set), plus a grand prize draw where one winner gets all 11 bundles. Prizes are sent after Christmas. Frist: 12. december 2026. Fill in the online form (name and email) at mamma-mia.com/12days-prize-draw and choose which daily draw(s) to enter; all entrants are also entered into the grand prize draw. Max one entry per person per day; each daily draw stays open until Dec 12, 2026, 23:59 GMT. Open to people 18+ where entry is lawful in their country of residence. No purchase necessary</description>
   </item>
   <item>
     <title>Kreafunk julekonkurrence 2026: vind din Kreafunk-ønskeseddel – Kreafunk ApS</title>
@@ -406,6 +398,14 @@
     <enclosure url="https://giveowl.com/og/a0fc0f36876d.jpg" type="image/jpeg" length="0"/>
     <pubDate>Sun, 25 Oct 2026 08:00:00 GMT</pubDate>
     <description>Præmie: Gavekort på 4.000 kr. til Nordicwoods.dk. Frist: 31. december 2026. Tilmeld dig nyhedsbrevet med fornavn og e-mail (kan afmeldes uden at miste deltagelsen). Vinderen trækkes 4. januar 2027</description>
+  </item>
+  <item>
+    <title>Månedlig lodtrækning om rejsegavekort – Travelmarket</title>
+    <link>https://giveowl.com/e/travelmarket--manedlig-lodtraekning-om-rejsegavekort--2026/</link>
+    <guid isPermaLink="true">https://giveowl.com/e/travelmarket--manedlig-lodtraekning-om-rejsegavekort--2026/</guid>
+    <enclosure url="https://giveowl.com/og/4db2124c099e.jpg" type="image/jpeg" length="0"/>
+    <pubDate>Sun, 25 Oct 2026 08:00:00 GMT</pubDate>
+    <description>Præmie: Månedligt rejsegavekort til Travelmarket (min. 1 vinder pr. måned). Frist: 31. januar 2027. Tilmeld dig Travelmarkets nyhedsbrev (gratis; gælder modtagere i Danmark, Sverige og Norge). Du deltager automatisk i de månedlige lodtrækninger fra februar 2026 til og med januar 2027 og udgår ved afmelding</description>
   </item>
 </channel>
 </rss>
