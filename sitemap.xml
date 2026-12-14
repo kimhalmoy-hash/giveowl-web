@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/nb/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://giveowl.com/"/>
     <xhtml:link rel="alternate" hreflang="nb" href="https://giveowl.com/nb/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://giveowl.com/es/"/>
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/au/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
@@ -525,7 +525,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/ca/advent-calendars/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1274,7 +1274,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/advent-calendars/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/adventskalender/"/>
     <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/julekalender/"/>
@@ -1464,7 +1464,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/au/christmas-competitions/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/christmas-giveaways/"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/christmas-competitions/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/christmas-competitions/"/>
@@ -1533,7 +1533,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/de/reise-gewinnspiele/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/win-a-trip-sweepstakes/"/>
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/holiday-competitions/"/>
     <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/reise-gewinnspiele/"/>
@@ -1870,7 +1870,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/c/gb/daily/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/daily/"/>
     <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/daily/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/daily/"/>
@@ -2091,7 +2091,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/todays-doors/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/badge/</loc>
@@ -2537,7 +2537,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/guide/christmas-giveaways-2026-australia/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://giveowl.com/nl/gids/kerstwinacties-2026-nederland-belgie/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/julekonkurranser-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/jultavlingar-2026/"/>
@@ -3448,6 +3448,10 @@
     <lastmod>2026-12-05</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/couche-tard-inc-and-mac-s-convenience-stores-inc-couche-tard-circle-k--couche-tard-circle-k-advent-calendar-2026-scratch-a-door-every-day-3-10-000-grand-prizes--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/faz-selection--f-a-z-adventskalender--2026/</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
@@ -3550,10 +3554,6 @@
   <url>
     <loc>https://giveowl.com/e/cricut-inc--cricut-holiday-sweepstakes-2026-50-winners-of-a-100-cricut-shop-credit--2026/</loc>
     <lastmod>2026-12-12</lastmod>
-  </url>
-  <url>
-    <loc>https://giveowl.com/e/aftershock-pc-pty-ltd-west-melbourne-vic--aftershock-pc-asus-silicon-power-christmas-gaming-pc-giveaway--2026/</loc>
-    <lastmod>2026-12-11</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/health-first-network--health-first-12-days-of-giving-contest--2026/</loc>
@@ -3660,6 +3660,10 @@
     <lastmod>2026-12-13</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/abc-fallsikring-as--abc-fallsikrings-julekonkurranse-2026-finn-nissene-og-vinn-en-valgfri-gave-til-2-000-kr--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/park-place-operations-fast-park--fast-park-12-days-of-giveaways--2026/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
@@ -3756,6 +3760,10 @@
     <lastmod>2026-12-10</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/j-blackwood-son-pty-ltd-blackwoods--blackwoods-12-days-of-christmas-2026-win-a-kogan-65-tv-welders-a-fume-extractor-and-more--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/starbucks-corporation--starbucks-for-life-2026-holiday-game-instant-wins-and-starbucks-for-life-grand-prizes--2026/</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
@@ -3816,10 +3824,6 @@
     <lastmod>2026-12-06</lastmod>
   </url>
   <url>
-    <loc>https://giveowl.com/e/red-reindeer-media-christmas-light-search--christmas-light-search-mychristmas-explorer-competition-2026-win-a-200-gift-card--2026/</loc>
-    <lastmod>2026-12-11</lastmod>
-  </url>
-  <url>
     <loc>https://giveowl.com/e/culver-franchising-system-llc-culver-s--12-days-of-culver-s-sweepstakes-2026-a-new-culver-s-prize-every-day--2026/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -3846,6 +3850,14 @@
   <url>
     <loc>https://giveowl.com/e/guitar-center--guitar-center-black-friday-sweepstakes-gear-giveaway--2026/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/scentre-group-limited-westfield-new-zealand--westfield-christmas-competition-2026-nz-win-5-000-in-westfield-gift-cards-enter-daily--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/scentre-group-limited-westfield--westfield-christmas-competition-2026-win-5-000-in-westfield-gift-cards-enter-daily--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/wdr-4--wdr-4-weihnachtsbonus--2026/</loc>
@@ -3934,6 +3946,10 @@
   <url>
     <loc>https://giveowl.com/e/express-health-ltd-pharmacy-online-glasgow--pharmacy-online-12-days-of-christmas-2026-a-new-prize-draw-every-day-to-christmas-eve--2026/</loc>
     <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/swansea-city-association-football-club-limited--swansea-city-afc-12-days-of-christmas-2026-a-new-free-prize-draw-every-day-to-christmas-ev--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/beaches-resorts--beaches-resorts-shelf-to-shore-sweepstakes--2026/</loc>
@@ -4096,6 +4112,10 @@
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
+    <loc>https://giveowl.com/e/bwh-hotels-central-europe-gmbh-best-western-eschborn--best-western-weihnachtsgewinnspiel-2026-einen-von-vier-hotelgutscheinen-fur-zwei-gewinnen--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://giveowl.com/e/bki-foods-a-s--bki-julekonkurrence-2026-vind-en-moccamaster-optio-1-ars-forbrug-af-bki-extra--2026/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -4202,6 +4222,14 @@
   <url>
     <loc>https://giveowl.com/e/the-roasters-pack--the-roasters-pack-coffee-advent-calendar-contest-origin-guess--2026/</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/itstands-limited-burchda-bikes-denver-co--burchda-y3-awd-e-bike-giveaway-2026-win-a-dual-motor-fat-tire-e-bike--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://giveowl.com/e/tylers-coffees-llc-tucson-az--tylers-coffees-12-days-of-christmas-giveaway-2026-win-a-jura-ena-4-coffee-machine-or-a-mys--2026/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://giveowl.com/e/pennsylvania-department-of-community-and-economic-development-visit-pa--visit-pa-winter-sweepstakes-2026-win-a-spa-getaway-for-two-at-the-lodge-at-woodloch--2026/</loc>
