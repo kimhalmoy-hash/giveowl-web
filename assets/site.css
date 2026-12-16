@@ -501,3 +501,6 @@ main.side .fs-tall.hub-tall{display:flex;flex-wrap:wrap}
 main.side .fs-tall.hub-tall>*{flex:1 1 0}
 main.side .fs-tall.hub-tall>.hub-null{display:none}
 @media (max-width:760px){ main.side .fs-tall.hub-tall>.hub-topp{flex-basis:100%} }
+
+/* Claude G-103 (15.12): on country pages the tile row repeats the filter row; hide the tiles, keep «More lists». */
+.hub-fliser.g103 > nav.fs-fliser{display:none}

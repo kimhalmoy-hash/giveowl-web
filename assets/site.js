@@ -256,13 +256,29 @@
   } catch (e) {}
 })();
 
+// Claude G-100 (15.12): deadlines are counted in the country of the page, not the Norwegian date. One time zone per country
+// (NZ Pacific/Auckland, AU Australia/Sydney, JP Asia/Tokyo, US/CA America/New_York …); other countries keep Europe/Oslo.
+// The day used is the later of the country day and the Oslo day, so an entry is never shown as open after its deadline.
+var GO_POTT = { nb: 'Totalt', no: 'Totalt', da: 'Samlet', sv: 'Totalt', de: 'Gesamtwert', en: 'Total', fi: 'Yhteensä', fr: 'Total', es: 'Total', it: 'Montepremi', nl: 'Totaal', pl: 'Łącznie', pt: 'Total', cs: 'Celkem', ja: '総額' }; // G-094: badge prefix when the amount is a pot/total
+var GO_LANDSDAG = function () {
+  var oslo; try { oslo = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { oslo = new Date().toISOString().slice(0, 10); }
+  try {
+    var p = location.pathname, m = /^\/c\/([a-z]{2})\//.exec(p), cc = m ? m[1] : '';
+    if (!cc && /^\/e\//.test(p)) { var a = document.querySelector('p.sti a[href^="/c/"], nav.sti a[href^="/c/"]'); var m2 = a && /^\/c\/([a-z]{2})\//.exec(a.getAttribute('href') || ''); if (m2) cc = m2[1]; }
+    var S = { nz: 'Pacific/Auckland', au: 'Australia/Sydney', jp: 'Asia/Tokyo', kr: 'Asia/Seoul', us: 'America/New_York', ca: 'America/Toronto', br: 'America/Sao_Paulo', mx: 'America/Mexico_City', za: 'Africa/Johannesburg', 'in': 'Asia/Kolkata' };
+    if (!S[cc]) return oslo;
+    var d = new Intl.DateTimeFormat('en-CA', { timeZone: S[cc], year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    return d > oslo ? d : oslo;
+  } catch (e) { return oslo; }
+};
 // Claude G-006/G-007/G-003 (2026-11-29): list cards on /c/ pages. The build puts data-slutt/data-start/data-int on each card;
 // here they get «Frist i dag» (red) / «i morgen» / «om X dager», the prize value as a badge, a «Se konkurransen» line
 // (the whole card is clickable through its title link) and «In English» on worldwide entries. No JS: the card is as before.
+// G-087 rest (Claude 11.–15.12): fr, it, nl, pl and ja added.
 // G-087 (Claude 9.12): one wording for deadlines on cards, rows and /e/ pages, the same as the front page: «4 dager igjen» (not «Om 4 døgn», which reads like a start).
 // n <= 1 keeps «Frist i dag» / «Frist i morgen». Languages not listed keep Intl.RelativeTimeFormat.
 var GO_IGJEN = function (n, L, rtf) {
-  var k = String(L || 'en').split('-')[0], T = { nb: '# dager igjen', no: '# dager igjen', nn: '# dagar att', da: '# dage tilbage', sv: '# dagar kvar', de: 'Noch # Tage', es: 'Quedan # días', fi: '# päivää jäljellä', en: '# days left' };
+  var k = String(L || 'en').split('-')[0], T = { nb: '# dager igjen', no: '# dager igjen', nn: '# dagar att', da: '# dage tilbage', sv: '# dagar kvar', de: 'Noch # Tage', es: 'Quedan # días', fi: '# päivää jäljellä', en: '# days left', fr: 'Plus que # jours', it: 'Ancora # giorni', nl: 'Nog # dagen', pl: 'Jeszcze # dni', ja: 'あと#日' };
   if (n >= 2 && T[k]) return T[k].replace('#', n);
   var t = rtf ? rtf.format(n, 'day') : String(n); return t.charAt(0).toUpperCase() + t.slice(1);
 };
@@ -273,7 +289,7 @@ var GO_IGJEN = function (n, L, rtf) {
     var L = document.documentElement.getAttribute('lang') || 'en', k2 = L.split('-')[0];
     var SE = { nb: 'Se konkurransen', sv: 'Se tävlingen', da: 'Se konkurrencen', de: 'Zum Gewinnspiel', fi: 'Katso arvonta', en: 'See the giveaway', fr: 'Voir le concours', es: 'Ver el sorteo', it: 'Vedi il concorso', nl: 'Bekijk de winactie', pl: 'Zobacz konkurs', pt: 'Ver o sorteio', tr: 'Çekilişi gör', ja: '詳細を見る', ko: '자세히 보기', zh: '查看详情', hi: 'देखें', id: 'Lihat kontes', ar: 'عرض المسابقة', cs: 'Zobrazit soutěž' };
     var ENG = { nb: 'På engelsk', sv: 'På engelska', da: 'På engelsk', de: 'Auf Englisch', fi: 'Englanniksi', fr: 'En anglais', es: 'En inglés', it: 'In inglese', nl: 'In het Engels', pl: 'Po angielsku', pt: 'Em inglês', tr: 'İngilizce', ja: '英語', ko: '영어', zh: '英文', hi: 'अंग्रेज़ी में', id: 'Bahasa Inggris', ar: 'بالإنجليزية', cs: 'V angličtině' };
-    var idag; try { idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { idag = new Date().toISOString().slice(0, 10); }
+    var idag = GO_LANDSDAG();
     var dager = function (d) { return Math.round((Date.parse(d + 'T12:00:00Z') - Date.parse(idag + 'T12:00:00Z')) / 864e5); };
     var rtf = null; try { rtf = new Intl.RelativeTimeFormat(L, { numeric: 'auto' }); } catch (e) {}
     var stor = function (s) { return s.charAt(0).toUpperCase() + s.slice(1); };
@@ -286,7 +302,7 @@ var GO_IGJEN = function (n, L, rtf) {
       if (sl && apen && rtf) { var n = dager(sl);
         if (n >= 0 && n <= 7) { var dt = a.querySelector('dl dt'); var frist = dt ? dt.textContent.trim() : '';
           merke(n <= 1 && frist ? frist + ' ' + rtf.format(n, 'day') : GO_IGJEN(n, L, rtf), n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); } }
-      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + v.textContent.replace(/^\s*\(|\)\s*$/g, ''), 'premie'); b.setAttribute('aria-hidden', 'true'); }
+      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + (a.getAttribute('data-pott') ? (GO_POTT[k2] || GO_POTT.en) + ' ' : '') + v.textContent.replace(/^\s*\(|\)\s*$/g, ''), 'premie'); b.setAttribute('aria-hidden', 'true'); }
       if (a.getAttribute('data-int') && k2 !== 'en') { merke('🌍 ' + (ENG[k2] || 'English'), 'engelsk'); var h = a.querySelector('h3'); if (h) h.setAttribute('lang', 'en'); }
       if (lenke) { var se = document.createElement('p'); se.className = 'oppf-se'; se.setAttribute('aria-hidden', 'true'); se.textContent = (SE[k2] || SE.en) + (document.documentElement.dir === 'rtl' ? ' ←' : ' →'); a.appendChild(se); a.classList.add('oppf-klikk'); }
     });
@@ -299,7 +315,7 @@ var GO_IGJEN = function (n, L, rtf) {
 // On the two «today's doors» pages the door number in the H1 is recomputed from today's date (1–24 December).
 (function () {
   try {
-    var idag; try { idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); } catch (e) { return; }
+    var idag = GO_LANDSDAG();
     var L = (document.documentElement.getAttribute('lang') || 'en').split('-')[0];
     var END = { nb: 'Avsluttet', da: 'Afsluttet', sv: 'Avslutad', de: 'Beendet', en: 'Ended', fi: 'Päättynyt', fr: 'Terminé', es: 'Finalizado', it: 'Concluso', nl: 'Afgelopen', pl: 'Zakończony', pt: 'Encerrado', tr: 'Sona erdi', ja: '終了', ko: '종료', zh: '已结束', hi: 'समाप्त', id: 'Berakhir', ar: 'انتهت', cs: 'Ukončeno' };
     var dagensSide = /^\/(dagens-luker|todays-doors)\/$/.test(location.pathname);
@@ -346,7 +362,7 @@ var GO_IGJEN = function (n, L, rtf) {
     var a = document.querySelector('article.oppf.stor[data-frist]'); if (!a) return;
     var tags = a.querySelector('.tags'), apen = a.querySelector('.tag.apen'); if (!tags || !apen) return;
     var L = (document.documentElement.getAttribute('lang') || 'en').split('-')[0];
-    var idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    var idag = GO_LANDSDAG();
     var sl = a.getAttribute('data-frist'), n = Math.round((Date.parse(sl + 'T12:00:00Z') - Date.parse(idag + 'T12:00:00Z')) / 864e5);
     var END = { nb: 'Avsluttet', da: 'Afsluttet', sv: 'Avslutad', de: 'Beendet', en: 'Ended', fi: 'Päättynyt', fr: 'Terminé', es: 'Finalizado', it: 'Concluso', nl: 'Afgelopen', pl: 'Zakończony', pt: 'Encerrado', tr: 'Sona erdi', ja: '終了', ko: '종료', zh: '已结束', hi: 'समाप्त', id: 'Berakhir', ar: 'انتهت', cs: 'Ukončeno' };
     if (n < 0) { apen.className = 'tag slutt'; apen.textContent = END[L] || END.en; return; }
@@ -374,7 +390,7 @@ var GO_IGJEN = function (n, L, rtf) {
 (function () {
   try {
     var L = document.documentElement.getAttribute('lang') || 'en';
-    var idag = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Oslo', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+    var idag = GO_LANDSDAG();
     var rtf = null; try { rtf = new Intl.RelativeTimeFormat(L, { numeric: 'auto' }); } catch (e) {}
     if (rtf) Array.prototype.forEach.call(document.querySelectorAll('.radliste li[data-slutt]'), function (li) {
       if (li.getAttribute('data-pyntet')) return; li.setAttribute('data-pyntet', '1');
