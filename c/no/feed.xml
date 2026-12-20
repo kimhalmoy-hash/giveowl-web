@@ -6,7 +6,7 @@
   <atom:link href="https://giveowl.com/c/no/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Hver oppføring lenker til arrangørens offisielle vilkår. GiveOwl samler aldri inn svarene dine.</description>
   <language>nb</language>
-  <lastBuildDate>Sat, 19 Dec 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 08:00:00 GMT</lastBuildDate>
   <item>
     <title>Digital Norway Julekonkurranse: vinn iPhone Air 256 GB – Digital Norway</title>
     <link>https://giveowl.com/e/digital-norway--digital-norway-julekonkurranse-vinn-iphone-air-256-gb--2026/</link>
@@ -182,14 +182,6 @@
     <enclosure url="https://giveowl.com/og/31d9e0bd6280.jpg" type="image/jpeg" length="0"/>
     <pubDate>Sat, 12 Dec 2026 08:00:00 GMT</pubDate>
     <description>Premie: Én vinner hver dag: startplasser til løp i Maratonkarusellen 2027 (bl.a. Bergen Ultra, Bergen Skogsmaraton og Bergen Maraton). Hovedpremie julaften: gratis deltakelse i alle seks løpene i 2027. Frist: 24. desember 2026. Meld deg på julekalenderen via maratonkarusellen.no, få dagens spørsmål på e-post og svar riktig for å være med i trekningen. Gratis, og du kan melde deg på underveis i desember. Kalenderen går 5.–24. desember</description>
-  </item>
-  <item>
-    <title>ELKO adventskalender 2026: gavekort hver søndag – Schneider Electric Norge AS (ELKO)</title>
-    <link>https://giveowl.com/e/schneider-electric-norge-as-elko--elko-adventskalender-2026-gavekort-hver-sondag--2026/</link>
-    <guid isPermaLink="true">https://giveowl.com/e/schneider-electric-norge-as-elko--elko-adventskalender-2026-gavekort-hver-sondag--2026/</guid>
-    <enclosure url="https://giveowl.com/og/4f11730591ec.jpg" type="image/jpeg" length="0"/>
-    <pubDate>Fri, 11 Dec 2026 08:00:00 GMT</pubDate>
-    <description>Premie: Gavekort på 1 000 kr hver uke (fire søndagsluker) og én hovedpremie: gavekort på 3 000 kr blant alle deltakere. Frist: 23. desember 2026. Svar riktig på ukens spørsmål om ELKO i dagens luke på elko.no og samtykk til nyhetsbrev fra ELKO/Schneider Electric. Gratis, 18 år+, bosatt i Norge; man kan delta flere ganger</description>
   </item>
   <item>
     <title>Bokklubbens julekalender 2026: gavekort på 300 kr hver dag – Bokklubben</title>
@@ -406,6 +398,14 @@
     <enclosure url="https://giveowl.com/og/3dae9f09f252.jpg" type="image/jpeg" length="0"/>
     <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
     <description>Premie: Fem trekninger: 1. des. Hydration Mask og Intense Hydration Sheet Mask; 6. des. SOS Repair Day Cream og Night Cream; 13. des. Instant Lift Day Cream og Night Cream; 20. des. Hydration Mask, Smoothing Body Scrub og Firming Body Lotion; 24. des. digital hudpleieprat med Ann Christin og personlig hudpleiepakke i full størrelse. Frist: 24. desember 2026. Åpne konkurranseluken på helena.no/pages/julekalender på trekningsdatoen og fyll inn e-postadressen din før kl. 23.59 samme dag. Uten kjøp og uten å melde seg på kalenderens e-poster. 18 år+ og må kunne motta premien i Fastlands-Norge; én deltakelse per trekning. Vinneren kontaktes på e-post innen fem virkedager</description>
+  </item>
+  <item>
+    <title>Escape Travel julekalender 2026: vinn reisegavekort på 10 000 kr – Escape Travel</title>
+    <link>https://giveowl.com/e/escape-travel--escape-travel-julekalender--2026/</link>
+    <guid isPermaLink="true">https://giveowl.com/e/escape-travel--escape-travel-julekalender--2026/</guid>
+    <enclosure url="https://giveowl.com/og/2499aff2db28.jpg" type="image/jpeg" length="0"/>
+    <pubDate>Sun, 29 Nov 2026 08:00:00 GMT</pubDate>
+    <description>Premie: Ett reisegavekort på 10 000 kr som kan brukes hos Escape Travel, Carpe Diem eller Cruise.no (påmeldingsturer eller flybilletter, gyldig i to år). Frist: 25. desember 2026. Hver søndag i advent åpner en ny luke på escape.no/kampanje/julekalender. Svar riktig på alle tre spørsmålene i luken og registrer deg for trekningen; jo flere luker, jo større vinnersjanse. Alle fire lukene er åpne til 25. desember. Gratis, over 18 år og bosatt i Norge. Vinneren trekkes i januar og kontaktes på e-post</description>
   </item>
 </channel>
 </rss>
