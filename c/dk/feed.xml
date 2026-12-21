@@ -6,7 +6,7 @@
   <atom:link href="https://giveowl.com/c/dk/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Hver konkurrence linker til arrangørens officielle betingelser. GiveOwl indsamler aldrig dine svar.</description>
   <language>da</language>
-  <lastBuildDate>Sat, 19 Dec 2026 08:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 08:00:00 GMT</lastBuildDate>
   <item>
     <title>Zenegys julekonkurrence 2026: Vind en el-ladcykel fra AM Ladcykler – Zenegy</title>
     <link>https://giveowl.com/e/zenegy--zenegys-julekonkurrence-vind-en-el-ladcykel--2026/</link>
@@ -384,14 +384,6 @@
     <description>Præmie: Hver dag trækkes et gavekort på 500 kr blandt de rigtige svar. Frist: 24. december 2026. Tilmeld dig med e-mail på julekalendersiden og svar på dagens quizspørgsmål 1.–24. december senest kl. 24:00 samme dag. Gratis</description>
   </item>
   <item>
-    <title>Haveselskabets adventskonkurrence 2026 – Haveselskabet</title>
-    <link>https://giveowl.com/e/haveselskabet--haveselskabets-adventskonkurrence--2026/</link>
-    <guid isPermaLink="true">https://giveowl.com/e/haveselskabet--haveselskabets-adventskonkurrence--2026/</guid>
-    <enclosure url="https://giveowl.com/og/ed6a6374cfc8.jpg" type="image/jpeg" length="0"/>
-    <pubDate>Tue, 03 Nov 2026 08:00:00 GMT</pubDate>
-    <description>Præmie: Fem præmier: én hver søndag i advent (1. s.: håndlavede kobbersvampe fra Havens Blikfang, 1.740 kr; 2. s.: porcelænscylinder af Birgitte Krøll fra Karen Blixen Museet, 2.500 kr; 3. s.: bålfad fra Zinkbakken, 2.215 kr; 4. s.: dækket bord fra Koustrup &amp; Co, 2.282 kr) og hovedpræmien: gavekort på 5.000 kr til Jespers Planteskole. Frist: 21. december 2026. Spil Haveselskabets adventsspil på haveselskabet.dk/konkurrencer/julekonkurrence/, én gang pr. dag fra 22. november til 21. december. Du skal acceptere nyhedsbreve fra Haveselskabet, og at navn og e-mail gives videre til ugens sponsor. Gratis; alle kan deltage undtagen ansatte og deres familie</description>
-  </item>
-  <item>
     <title>ATP / Pension for alle: julekalender 2026 – ATP (pensionforalle.dk)</title>
     <link>https://giveowl.com/e/atp-pensionforalle-dk--atp-pension-for-alle-julekalender-2026--2026/</link>
     <guid isPermaLink="true">https://giveowl.com/e/atp-pensionforalle-dk--atp-pension-for-alle-julekalender-2026--2026/</guid>
@@ -406,6 +398,14 @@
     <enclosure url="https://giveowl.com/og/bacf0fb5d1c1.jpg" type="image/jpeg" length="0"/>
     <pubDate>Sat, 31 Oct 2026 08:00:00 GMT</pubDate>
     <description>Præmie: Dagligt gavekort på 500 kr; hver dag du deltager giver et lod i trækningen om hovedpræmien, et gavekort på 5.000 kr. Frist: 24. december 2026. Deltag på spil.bog-ide.dk/julekalender med gratis Bog &amp; idé Klub-medlemskab. 18+, bopæl i Danmark, én deltagelse pr. dag. 1.–24.12.2026 kl. 23:59</description>
+  </item>
+  <item>
+    <title>Club Sallings julekalender 2026 – Salling</title>
+    <link>https://giveowl.com/e/salling--club-sallings-julekalender--2026/</link>
+    <guid isPermaLink="true">https://giveowl.com/e/salling--club-sallings-julekalender--2026/</guid>
+    <enclosure url="https://giveowl.com/og/f7e438964c94.jpg" type="image/jpeg" length="0"/>
+    <pubDate>Sat, 31 Oct 2026 08:00:00 GMT</pubDate>
+    <description>Præmie: Daglige vindere 1.–24. december, samlet præmieværdi over 800.000 kr (fx 228 × Humdakin håndcreme 1.12. … 48 × Elizabeth Arden Eternal Aura EdP 24.12.). Frist: 24. december 2026. Tryk «Deltag her» i julekalenderen i ClubSalling-appen. Gratis, 18+, bosat i Danmark. Præmier afhentes i Salling Aalborg, Aarhus, Kultorvet eller Rødovre senest 31.01.2027</description>
   </item>
 </channel>
 </rss>
