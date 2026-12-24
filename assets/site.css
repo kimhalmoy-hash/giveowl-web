@@ -504,3 +504,5 @@ main.side .fs-tall.hub-tall>.hub-null{display:none}
 
 /* Claude G-103 (15.12): on country pages the tile row repeats the filter row; hide the tiles, keep «More lists». */
 .hub-fliser.g103 > nav.fs-fliser{display:none}
+
+/*g112*/ .hub-tall .hub-tom{opacity:1}
