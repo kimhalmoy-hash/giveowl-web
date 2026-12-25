@@ -284,7 +284,7 @@ var GO_IGJEN = function (n, L, rtf) {
 };
 (function () {
   try {
-    var kort = document.querySelectorAll('article.oppf[data-slutt], article.oppf[data-start], article.oppf[data-int]');
+    var kort = document.querySelectorAll('article.oppf'); /* G-139 (2026-12-25): also cards without dates, so every card with a title link gets «Se konkurransen →» and is clickable */
     if (!kort.length) return;
     var L = document.documentElement.getAttribute('lang') || 'en', k2 = L.split('-')[0];
     var SE = { nb: 'Se konkurransen', sv: 'Se tävlingen', da: 'Se konkurrencen', de: 'Zum Gewinnspiel', fi: 'Katso arvonta', en: 'See the giveaway', fr: 'Voir le concours', es: 'Ver el sorteo', it: 'Vedi il concorso', nl: 'Bekijk de winactie', pl: 'Zobacz konkurs', pt: 'Ver o sorteio', tr: 'Çekilişi gör', ja: '詳細を見る', ko: '자세히 보기', zh: '查看详情', hi: 'देखें', id: 'Lihat kontes', ar: 'عرض المسابقة', cs: 'Zobrazit soutěž' };
