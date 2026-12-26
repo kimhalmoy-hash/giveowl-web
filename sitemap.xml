@@ -339,6 +339,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -350,6 +352,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -357,6 +360,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -390,6 +394,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -401,6 +407,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -408,6 +415,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -437,6 +445,64 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/advent-calendars/"/>
   </url>
   <url>
+    <loc>https://giveowl.com/c/be/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://giveowl.com/c/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://giveowl.com/c/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
+  </url>
+  <url>
+    <loc>https://giveowl.com/c/be/fr/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://giveowl.com/c/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://giveowl.com/c/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
+  </url>
+  <url>
     <loc>https://giveowl.com/c/be/advent-calendars/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/julekalender/"/>
@@ -463,10 +529,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/advent-calendars/"/>
   </url>
   <url>
-    <loc>https://giveowl.com/c/ca/</loc>
+    <loc>https://giveowl.com/c/br/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -478,6 +546,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -485,6 +554,36 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
+  </url>
+  <url>
+    <loc>https://giveowl.com/c/ca/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://giveowl.com/c/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://giveowl.com/c/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -518,6 +617,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -529,6 +630,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -536,6 +638,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -569,6 +672,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -580,6 +685,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -587,6 +693,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -620,6 +727,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -631,6 +740,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -638,6 +748,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -645,6 +756,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -656,6 +769,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -663,6 +777,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -670,6 +785,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -681,6 +798,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -688,6 +806,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -721,6 +840,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -732,6 +853,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -739,6 +861,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -746,6 +869,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -757,6 +882,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -764,6 +890,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -797,6 +924,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -808,6 +937,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -815,6 +945,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -822,6 +953,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -833,6 +966,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -840,6 +974,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -873,6 +1008,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -884,6 +1021,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -891,6 +1029,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -920,10 +1059,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/advent-calendars/"/>
   </url>
   <url>
-    <loc>https://giveowl.com/c/nl/</loc>
+    <loc>https://giveowl.com/c/jp/</loc>
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -935,6 +1076,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -942,6 +1084,36 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
+  </url>
+  <url>
+    <loc>https://giveowl.com/c/nl/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
+    <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
+    <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
+    <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
+    <xhtml:link rel="alternate" hreflang="de-DE" href="https://giveowl.com/c/de/"/>
+    <xhtml:link rel="alternate" hreflang="da-DK" href="https://giveowl.com/c/dk/"/>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://giveowl.com/c/es/"/>
+    <xhtml:link rel="alternate" hreflang="fi-FI" href="https://giveowl.com/c/fi/"/>
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://giveowl.com/c/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
+    <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
+    <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
+    <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
+    <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
+    <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://giveowl.com/c/pl/"/>
+    <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
+    <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -975,6 +1147,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -986,6 +1160,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -993,6 +1168,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -1000,6 +1176,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -1011,6 +1189,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -1018,6 +1197,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -1025,6 +1205,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -1036,6 +1218,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -1043,6 +1226,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -1102,6 +1286,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -1113,6 +1299,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -1120,6 +1307,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -1127,6 +1315,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -1138,6 +1328,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -1145,6 +1336,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -1178,6 +1370,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -1189,6 +1383,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -1196,6 +1391,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -1587,6 +1783,8 @@
     <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="de-AT" href="https://giveowl.com/c/at/"/>
     <xhtml:link rel="alternate" hreflang="en-AU" href="https://giveowl.com/c/au/"/>
+    <xhtml:link rel="alternate" hreflang="nl-BE" href="https://giveowl.com/c/be/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://giveowl.com/c/br/"/>
     <xhtml:link rel="alternate" hreflang="en-CA" href="https://giveowl.com/c/ca/"/>
     <xhtml:link rel="alternate" hreflang="de-CH" href="https://giveowl.com/c/ch/"/>
     <xhtml:link rel="alternate" hreflang="cs-CZ" href="https://giveowl.com/c/cz/"/>
@@ -1598,6 +1796,7 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://giveowl.com/c/gb/"/>
     <xhtml:link rel="alternate" hreflang="en-IE" href="https://giveowl.com/c/ie/"/>
     <xhtml:link rel="alternate" hreflang="it-IT" href="https://giveowl.com/c/it/"/>
+    <xhtml:link rel="alternate" hreflang="ja-JP" href="https://giveowl.com/c/jp/"/>
     <xhtml:link rel="alternate" hreflang="nl-NL" href="https://giveowl.com/c/nl/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/c/no/"/>
     <xhtml:link rel="alternate" hreflang="en-NZ" href="https://giveowl.com/c/nz/"/>
@@ -1605,6 +1804,7 @@
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/c/se/"/>
     <xhtml:link rel="alternate" hreflang="en-US" href="https://giveowl.com/c/us/"/>
     <xhtml:link rel="alternate" hreflang="en-ZA" href="https://giveowl.com/c/za/"/>
+    <xhtml:link rel="alternate" hreflang="fr-BE" href="https://giveowl.com/c/be/fr/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://giveowl.com/c/other/"/>
   </url>
   <url>
@@ -2119,7 +2319,7 @@
   </url>
   <url>
     <loc>https://giveowl.com/guide/christmas-competitions-uk-2026/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://giveowl.com/nl/gids/kerstwinacties-2026-nederland-belgie/"/>
     <xhtml:link rel="alternate" hreflang="nb-NO" href="https://giveowl.com/nb/guide/julekonkurranser-2026/"/>
     <xhtml:link rel="alternate" hreflang="sv-SE" href="https://giveowl.com/sv/guide/jultavlingar-2026/"/>

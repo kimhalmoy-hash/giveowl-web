@@ -143,13 +143,14 @@
     var aar = e.aar || +(e.start||e.slutt||e.funnet||IDAG).slice(0,4);
     var start=e.start, slutt=e.slutt;
     if(!start && e.type==='julekalender'){start=aar+'-12-01'; if(!slutt) slutt=aar+'-12-31';}
+    if(e.type==='julekalender' && !e.slutt) slutt=aar+'-12-24'; /* G-144 (2026-12-26): advent calendar without deadline ends 24 Dec (same rule as the list pages, G-139) */
     if(slutt && slutt<IDAG) return 'utløpt';
     if(start && start>IDAG) return 'kommer';
     return 'aktiv';
   }
   function merk(){ALLE.forEach(function(e){e._status=status(e);});}
   merk();
-  function lukeÅpen(e){return e.type==='julekalender' && e._status==='aktiv' && IDAG.slice(5,7)==='12';}
+  function lukeÅpen(e){return e.type==='julekalender' && e._status==='aktiv' && IDAG.slice(5,7)==='12' && +IDAG.slice(8,10)<=24;} /* G-144: «Luke åpen» only 1–24 Dec, «Åpen» otherwise */
   var adventSesong = /^(11|12)$/.test(IDAG.slice(5,7));
 
   // ---------- Mine deltakelser ----------
@@ -213,6 +214,7 @@
 
   function tegnTekster(){
     var si=sprakInfo(S.lang)||SPRAK[0]; document.documentElement.lang = S.lang; document.documentElement.dir = si.dir||'ltr';
+    if(CFG.web){ var TT={nb:'GiveOwl – Konkurranser og julekalendere',da:'GiveOwl – Konkurrencer og julekalendere',sv:'GiveOwl – Tävlingar och julkalendrar',de:'GiveOwl – Gewinnspiele & Adventskalender',fi:'GiveOwl – Kilpailut ja joulukalenterit',fr:'GiveOwl – Concours et calendriers de l’Avent',es:'GiveOwl – Sorteos y calendarios de adviento',it:'GiveOwl – Concorsi e calendari dell’Avvento',nl:'GiveOwl – Winacties en adventskalenders',pl:'GiveOwl – Konkursy i kalendarze adwentowe'}; document.title = TT[S.lang] || TT[String(S.lang).split('-')[0]] || 'GiveOwl – Giveaways, sweepstakes & contests'; } /* G-144 (2026-12-26): tab title in the page language */
     document.querySelectorAll('[data-t]').forEach(function(n){n.textContent=t(n.getAttribute('data-t'));});
     $('ingress').textContent = S.vis==='idag' ? t('ingress_idag') : S.vis==='mine' ? t('ingress_mine') : S.vis==='gaver' ? t('gaver_ingress') : (S.vis==='innst'||S.vis==='plus') ? t('ingress_innst') : t('ingress');
     $('sok').placeholder=t('sok'); $('sok').setAttribute('aria-label',t('sok'));
@@ -239,7 +241,7 @@
     if(sv){ var sb=document.createElement('button'); sb.className='chip ses'; sb.type='button'; sb.id='sesChip'; sb.textContent='\u{1F3F7}\uFE0F '+sesNavn(); sb.setAttribute('aria-pressed',S.ses?'true':'false'); sb.onclick=function(){ S.ses=!S.ses; oppdater(); }; el.appendChild(sb); }
     if(kat.length<2) return;
     chip(el,'alle',t('kat_alle'),S.kategori==='alle',function(v){S.kategori=v;oppdater();});
-    kat.forEach(function(k){chip(el,k,navn[k]||k,S.kategori===k,function(v){S.kategori=v;oppdater();});});
+    kat.forEach(function(k){chip(el,k,navn[k]||String(k).charAt(0).toLocaleUpperCase(S.lang)+String(k).slice(1),S.kategori===k,function(v){S.kategori=v;oppdater();});}); /* G-147: «opplevelse»/«sport» capitalised */
   }
 
   function treff(e){
@@ -643,6 +645,12 @@
     document.querySelectorAll('#bunn button').forEach(function(b){if(b.dataset.vis===S.vis || (S.vis==='plus' && b.dataset.vis==='innst')) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');});
     tegnTekster();
     var pr=$('idagPrikk'), igjen=dagligeIgjen().length; pr.textContent=igjen; pr.classList.toggle('skjult',!(igjen>0));
+    if(CFG.web){ /* G-147 (2026-12-26): hint when the «Uten kjøp» filter hides entries */
+      var fh=$('g147FilterHint'); if(!fh){ fh=document.createElement('p'); fh.id='g147FilterHint'; fh.className='merk g147-hint'; fh.hidden=true; var rr=$('utenKjop').closest('.rad'); rr.parentNode.insertBefore(fh, rr.nextSibling); }
+      var skj=0; if(S.vis==='utforsk' && S.utenKjop) skj=ALLE.filter(function(e){ return e.type===S.type && iLand(e) && (S.visUtlopt || e._status!=='utløpt') && e.kreverKjop && (!S.kunFav || fav.has(e.id)); }).length;
+      var FH={nb:['skjult av filteret «Uten kjøp»','Skjulte vises når du slår av «Uten kjøp».'],en:['hidden by the “No purchase necessary” filter'],da:['skjult af filteret «Uden køb»'],sv:['dolda av filtret «Utan köp»'],de:['durch den Filter «Ohne Kauf» ausgeblendet']};
+      fh.hidden = !(skj>0); if(skj>0) fh.textContent = skj + ' ' + (FH[S.lang]||FH[String(S.lang).split('-')[0]]||FH.en)[0];
+    }
     if(S.vis==='utforsk') tegnUtforsk(); else if(S.vis==='idag') tegnIdag(); else if(S.vis==='mine') tegnMine(); else if(S.vis==='plus') tegnPlus(); else if(S.vis==='gaver') tegnGaver(); else tegnInnst();
     tegnSpor(); tegnNyeBanner();
   }

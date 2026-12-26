@@ -56,7 +56,10 @@
     var land = o.land, idag = o.idag;
     var syn = o.alle.filter(function (e) { return (e.land === land || e.land === 'INT') && !e.kreverKjop && e.status !== 'utløpt' && !(e.slutt && e.slutt < idag); });
     var konk = syn.filter(function (e) { return e.type === 'konkurranse'; }).sort(function (a, b) { return aktiv(a) - aktiv(b) || (a.slutt || '9999').localeCompare(b.slutt || '9999') || a.tittel.localeCompare(b.tittel); });
-    var jul = syn.filter(function (e) { return e.type === 'julekalender'; }).sort(function (a, b) { return aktiv(a) - aktiv(b) || (a.start || '9999').localeCompare(b.start || '9999') || a.tittel.localeCompare(b.tittel); });
+    var jul = syn.filter(function (e) { return e.type === 'julekalender'; }).sort(function (a, b) { return aktiv(a) - aktiv(b) || (a.land === 'INT' ? 1 : 0) - (b.land === 'INT' ? 1 : 0) /* G-147 (2026-12-26): the country's own calendars before worldwide ones */ || (a.start || '9999').localeCompare(b.start || '9999') || a.tittel.localeCompare(b.tittel); });
+    // G-147 (Claude 2026-12-26): Horde («100 000 kr hovedpremie …») has no premieVerdi in the data and was missing from «Største premier».
+    // Read the main prize from the text only when it is explicitly called the main prize («hovedpremie»/«hovedgevinst»); the data file is not changed.
+    konk = konk.map(function (e) { if (e.premieVerdi || e.land !== land) return e; var m = /(\d[\d\s .]*)\s*(kr|NOK)\s+hoved(?:premie|gevinst)|hoved(?:premie|gevinst)[^\d]{0,20}(\d[\d\s .]*)\s*(kr|NOK)/i.exec(e.premie || ''); if (!m) return e; var v = Number(String(m[1] || m[3]).replace(/[^\d]/g, '')); return v > 0 ? Object.assign({}, e, { premieVerdi: v, valuta: 'NOK' }) : e; });
     var ant = {}; konk.forEach(function (e) { if (e.premieVerdi && e.valuta) ant[e.valuta] = (ant[e.valuta] || 0) + 1; });
     var cur = Object.keys(ant).sort(function (a, b) { return ant[b] - ant[a]; })[0];
     var topp = konk.filter(function (e) { return e.premieVerdi && e.valuta === cur; }).sort(function (a, b) { return b.premieVerdi - a.premieVerdi; });

@@ -302,7 +302,7 @@ var GO_IGJEN = function (n, L, rtf) {
       if (sl && apen && rtf) { var n = dager(sl);
         if (n >= 0 && n <= 7) { var dt = a.querySelector('dl dt'); var frist = dt ? dt.textContent.trim() : '';
           merke(n <= 1 && frist ? frist + ' ' + rtf.format(n, 'day') : GO_IGJEN(n, L, rtf), n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); } }
-      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + (a.getAttribute('data-pott') ? (GO_POTT[k2] || GO_POTT.en) + ' ' : '') + v.textContent.replace(/^\s*\(|\)\s*$/g, ''), 'premie'); b.setAttribute('aria-hidden', 'true'); }
+      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + (a.getAttribute('data-pott') && !/total|totalt|samlet|gesamtwert|yhteens|montepremi|totaal|łącznie|celkem|総額/i.test(v.textContent) ? (GO_POTT[k2] || GO_POTT.en) + ' ' : '') + v.textContent.replace(/^\s*\(|\)\s*$/g, '') /* G-145 (2026-12-26): no «Total $103,795 total» */, 'premie'); b.setAttribute('aria-hidden', 'true'); }
       if (a.getAttribute('data-int') && k2 !== 'en') { merke('🌍 ' + (ENG[k2] || 'English'), 'engelsk'); var h = a.querySelector('h3'); if (h) h.setAttribute('lang', 'en'); }
       if (lenke) { var se = document.createElement('p'); se.className = 'oppf-se'; se.setAttribute('aria-hidden', 'true'); se.textContent = (SE[k2] || SE.en) + (document.documentElement.dir === 'rtl' ? ' ←' : ' →'); a.appendChild(se); a.classList.add('oppf-klikk'); }
     });
