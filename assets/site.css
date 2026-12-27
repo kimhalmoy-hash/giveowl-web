@@ -507,3 +507,29 @@ main.side .fs-tall.hub-tall>.hub-null{display:none}
 .hub-fliser.g103 > nav.fs-fliser{display:none}
 
 /*g112*/ main.side .fs-tall.hub-tall>.hub-tom{opacity:1} /* 2026-12-25: higher specificity than main.side .fs-tall>.hub-tom (0.5) */
+
+
+/* g1227 */
+/* G-149 (Claude 2026-12-27): /e/ pages on phones: label above the text, full width; smaller H1; breadcrumb on one line so the button stays near the top */
+@media (max-width:479px){
+  article.oppf.stor dl{grid-template-columns:minmax(0,1fr);gap:2px 0}
+  article.oppf.stor dl dt{margin-top:8px}
+  article.oppf.stor dl dt:first-child{margin-top:0}
+  article.oppf.stor h1{font-size:23px;line-height:1.15}
+  main.side:has(> article.oppf.stor) > p.sti{font-size:13px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  main.side:has(> article.oppf.stor) > p.sti a{min-height:32px;padding:4px 0}
+  article.oppf.stor{padding:16px}
+  article.oppf.stor .oppf-type{margin:-16px -16px 10px;padding:8px 16px}
+}
+article.oppf.stor ul.e-punkt{margin:0;padding-left:1.2em}
+article.oppf.stor ul.e-punkt li{margin:0 0 3px}
+/* G-153: country picker on phones – both columns start at the same height (CSS columns pushed the first group down 4 px) */
+@media (max-width:760px){.lm-grupper{columns:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .lm-grupper>.lm-gruppe:nth-child(1){grid-column:1;grid-row:1}
+  .lm-grupper>.lm-gruppe:nth-child(2){grid-column:1;grid-row:2}
+  .lm-grupper>.lm-gruppe:nth-child(3){grid-column:2;grid-row:1}
+  .lm-grupper>.lm-gruppe:nth-child(n+4){grid-column:2}}
+/* G-153: footer – Europe (many countries) in two columns on wide screens */
+@media (min-width:900px){footer.site .fl-grid>div:has(> a:nth-child(9)){grid-column:span 2;columns:2;column-gap:20px}footer.site .fl-grid>div:has(> a:nth-child(9))>a{break-inside:avoid}}
+h2.delthode.g150{margin-top:18px}
+/* /g1227 */
