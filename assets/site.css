@@ -509,6 +509,8 @@ main.side .fs-tall.hub-tall>.hub-null{display:none}
 /*g112*/ main.side .fs-tall.hub-tall>.hub-tom{opacity:1} /* 2026-12-25: higher specificity than main.side .fs-tall>.hub-tom (0.5) */
 
 
+
+
 /* g1227 */
 /* G-149 (Claude 2026-12-27): /e/ pages on phones: label above the text, full width; smaller H1; breadcrumb on one line so the button stays near the top */
 @media (max-width:479px){
