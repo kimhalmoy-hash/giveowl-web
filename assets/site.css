@@ -507,7 +507,6 @@ main.side .fs-tall.hub-tall>.hub-null{display:none}
 .hub-fliser.g103 > nav.fs-fliser{display:none}
 
 /*g112*/ main.side .fs-tall.hub-tall>.hub-tom{opacity:1} /* 2026-12-25: higher specificity than main.side .fs-tall>.hub-tom (0.5) */
-
 /* g1227 */
 /* G-149 (Claude 2026-12-27): /e/ pages on phones: label above the text, full width; smaller H1; breadcrumb on one line so the button stays near the top */
 @media (max-width:479px){
@@ -532,3 +531,34 @@ article.oppf.stor ul.e-punkt li{margin:0 0 3px}
 @media (min-width:900px){footer.site .fl-grid>div:has(> a:nth-child(9)){grid-column:span 2;columns:2;column-gap:20px}footer.site .fl-grid>div:has(> a:nth-child(9))>a{break-inside:avoid}}
 h2.delthode.g150{margin-top:18px}
 /* /g1227 */
+/* g1229 */
+/* G-157: «Closing today» with 1–2 cards: wide, low cards */
+main .oppfliste[data-g29-faa]{grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:16px}
+main .oppfliste[data-g29-faa]>.oppf{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:20px;row-gap:4px;align-items:center;padding:12px 16px}
+main .oppfliste[data-g29-faa="1"]>.oppf,main .oppfliste[data-g29-faa="2"]>.oppf{border-left:4px solid #B42318}
+@media (min-width:1100px){main .oppfliste[data-g29-faa="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}main .oppfliste[data-g29-faa="2"]>.oppf{grid-template-columns:minmax(0,1fr);align-content:start}main .oppfliste[data-g29-faa="2"]>.oppf>.oppf-se{display:none}}
+main .oppfliste[data-g29-faa]>.oppf>*{grid-column:1;margin:0}
+main .oppfliste[data-g29-faa] .oppf-type{display:none}
+main .oppfliste[data-g29-faa] .oppf .arrlogo{width:28px;height:28px;padding:3px}
+main .oppfliste[data-g29-faa] .oppf dl{margin:0}
+main .oppfliste[data-g29-faa] .oppf dt,main .oppfliste[data-g29-faa] .oppf dt:first-child+dd:not([dir]){display:none}
+main .oppfliste[data-g29-faa] .oppf dd{margin:0}
+main .oppfliste[data-g29-faa] .oppf[data-pyntet] dl dd[dir="auto"]{-webkit-line-clamp:1}
+main .oppfliste[data-g29-faa]>.oppf>.oppf-se{grid-column:2;grid-row:1/span 4;padding:0;white-space:nowrap}
+@media (max-width:760px){main .oppfliste[data-g29-faa]>.oppf{grid-template-columns:minmax(0,1fr)}main .oppfliste[data-g29-faa]>.oppf>.oppf-se{display:none}}
+/* G-158: initials for cards without a logo */
+.arrlogo.g158{background:#EEF0F8;padding:0;overflow:hidden}.arrlogo.g158 .logo-init{min-width:0;min-height:0;font-size:13px}
+/* G-162: clickable «Biggest prize» box */
+main.side .fs-tall>a.hub-topp{background:#fff}
+main.side .fs-tall>a.hub-topp .g162-navn{display:block;font-style:normal;font-size:13px;color:var(--dempet);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+@media (max-width:760px){main.side .fs-tall>a.hub-topp{white-space:nowrap}main.side .fs-tall>a.hub-topp .g162-navn{font-size:12px;margin:0;min-width:0}}
+#storste-premie{scroll-margin-top:90px}
+main #storste-premie:target{outline:3px solid var(--oransje,#F7931E);outline-offset:3px;animation:g162 1.6s ease-out}
+@keyframes g162{from{background-color:#FFE3B8}}
+@media (prefers-reduced-motion:reduce){main #storste-premie:target{animation:none}}
+/* G-154 */
+.g154-tom{margin:8px 0 16px}.g154-tom a{font-weight:700}
+/* G-159: wishlist on phones – the form is right below, so the jump button goes and the two links share one line */
+@media (max-width:640px){.onske-app .onske-handlinger:has(>a[href="#mine"]){gap:4px 16px;margin:8px 0}.onske-app .onske-handlinger:has(>a[href="#mine"])>button.primar:first-child{display:none}
+.onske-app .onske-handlinger:has(>a[href="#mine"])>a.knapp{flex:0 1 auto;background:none;border:0;box-shadow:none;padding:8px 0;min-height:0;font-size:14px;text-decoration:underline;color:var(--natt-2,#2B3A7A)}}
+/* /g1229 */

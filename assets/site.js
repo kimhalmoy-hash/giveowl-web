@@ -302,7 +302,7 @@ var GO_IGJEN = function (n, L, rtf) {
       if (sl && apen && rtf) { var n = dager(sl);
         if (n >= 0 && n <= 7) { var dt = a.querySelector('dl dt'); var frist = dt ? dt.textContent.trim() : '';
           merke(n <= 1 && frist ? frist + ' ' + rtf.format(n, 'day') : GO_IGJEN(n, L, rtf), n === 0 ? 'frist-idag' : n === 1 ? 'frist-snart' : 'frist-uke'); } }
-      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + (a.getAttribute('data-pott') && !/total|totalt|samlet|gesamtwert|yhteens|montepremi|totaal|łącznie|celkem|総額/i.test(v.textContent) ? (GO_POTT[k2] || GO_POTT.en) + ' ' : '') + v.textContent.replace(/^\s*\(|\)\s*$/g, '') /* G-145 (2026-12-26): no «Total $103,795 total» */, 'premie'); b.setAttribute('aria-hidden', 'true'); }
+      var v = a.querySelector('dd .verdi'); if (v) { var b = merke('🎁 ' + ((a.getAttribute('data-pott') || a.getAttribute('data-g29-pott')) /* G-159 */ && !/total|totalt|samlet|gesamtwert|yhteens|montepremi|totaal|łącznie|celkem|総額/i.test(v.textContent) ? (GO_POTT[k2] || GO_POTT.en) + ' ' : '') + v.textContent.replace(/^\s*\(|\)\s*$/g, '') /* G-145 (2026-12-26): no «Total $103,795 total» */, 'premie'); b.setAttribute('aria-hidden', 'true'); }
       if (a.getAttribute('data-int') && k2 !== 'en') { merke('🌍 ' + (ENG[k2] || 'English'), 'engelsk'); var h = a.querySelector('h3'); if (h) h.setAttribute('lang', 'en'); }
       if (lenke) { var se = document.createElement('p'); se.className = 'oppf-se'; se.setAttribute('aria-hidden', 'true'); se.textContent = (SE[k2] || SE.en) + (document.documentElement.dir === 'rtl' ? ' ←' : ' →'); a.appendChild(se); a.classList.add('oppf-klikk'); }
     });
@@ -381,6 +381,8 @@ var GO_IGJEN = function (n, L, rtf) {
     Array.prototype.forEach.call(document.querySelectorAll('dd .verdi, .radpremie .verdi'), function (v) { /* G-040 rest (3.12): compact rows too */
       var dd = v.parentNode, tekst = ''; Array.prototype.forEach.call(dd.childNodes, function (n) { if (n !== v && !(n.nodeType === 1 && n.classList.contains('verdi'))) tekst += n.textContent; });
       var a = num(v.textContent), t = num(tekst); if (a.length && a.every(function (x) { return t.indexOf(x) >= 0; })) v.hidden = true;
+      /* G-159 (29.12): «(R$ 17.174,82) (R$ 17.175)» – the badge is the rounded form of an amount with cents */
+      else if (a.length === 1 && (tekst.match(/\d[\d.,'’\u00a0\u202f ]*[.,]\d{2}(?!\d)/g) || []).some(function (x) { return String(Math.round(Number(x.replace(/\D/g, '')) / 100)) === a[0]; })) v.hidden = true;
     });
   } catch (e) {}
 })();
