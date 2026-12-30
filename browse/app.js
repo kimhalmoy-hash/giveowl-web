@@ -223,7 +223,7 @@
     landValg($('land'));
     fyllValg($('sortering'),[['frist',t('sort_frist')],['nyest',t('sort_nyest')],['verdi',t('sort_verdi')]],S.sort);
     $('sortering').setAttribute('aria-label',t('sort_aria'));
-    var ik=t('innsats_kort'); fyllValg($('innsats'),[['alle',t('innsats_alle')],['rask',ik.rask],['middels',ik.middels],['lang',ik.lang]],S.innsats);
+    var ik=t('innsats_kort'); fyllValg($('innsats'),[['alle',S.lang==='nb'?'Alle nivåer':t('innsats_alle')],['rask',ik.rask],['middels',ik.middels],['lang',ik.lang]],S.innsats);
     $('innsats').setAttribute('aria-label',t('innsats_aria'));
     var lenker=[]; if(CFG.privacyUrl) lenker.push('<a href="'+CFG.privacyUrl+'" target="_blank" rel="noopener">'+t('personvern')+'</a>');
     if(CFG.submitUrl) lenker.push('<a href="'+CFG.submitUrl+'" target="_blank" rel="noopener">'+t('send_inn')+'</a>');
@@ -354,10 +354,13 @@
     else if(S.type==='julekalender' && (S.land==='ALLE'||landHar)){tittel=t('tom_jul_t');tekst=t('tom_jul');}
     else if(S.land!=='ALLE' && !landHar){tittel=t('tom_land_t',{land:landNavn(S.land)});tekst=S.type==='julekalender'?t('tom_jul'):t('tom_land');knapper.push(['alle',t('vis_alle_land')]);}
     else {tittel=t('tom_filter_t');tekst=t('tom_filter');}
+    var g168Sok = !S.kunFav && S.sok.trim()!=='';
+    if(g168Sok){tittel=t('tom_filter_t');tekst=t('tom_filter');knapper=[];}
     t0.innerHTML=ugleSvg(64)+'<strong></strong><p></p><div class="rad"></div>';
     t0.querySelector('strong').textContent=tittel; t0.querySelector('p').textContent=tekst;
     var r=t0.querySelector('.rad');
     knapper.forEach(function(k){var b=document.createElement('button');b.className='knapp lys';b.type='button';b.textContent=k[1];b.onclick=function(){S.land='ALLE';oppdater();};r.appendChild(b);});
+    if(CFG.web && !KUN){var g168Liste=ALLE.some(treff); if(!g168Liste && !S.kunFav && (S.sok.trim() || S.kategori!=='alle' || S.innsats!=='alle')){var rb=document.createElement('button');rb.className='knapp';rb.type='button';rb.id='g168Nullstill';rb.textContent=g165()[3];rb.onclick=function(){S.sok='';$('sok').value='';S.kategori='alle';S.innsats='alle';S.ses=false;oppdater();$('sok').focus();};r.insertBefore(rb,r.firstChild);}}
     if(CFG.submitUrl && !S.kunFav){var a=document.createElement('a');a.className='knapp lys';a.href=CFG.submitUrl;a.target='_blank';a.rel='noopener';a.textContent=t('tips_oss');r.appendChild(a);}
     return t0;
   }
@@ -565,7 +568,7 @@
     ss.setAttribute('aria-label',t('innst_sprak')); ss.onchange=function(){settSprak(ss.value); var n=$('sprakValg'); if(n) n.focus();};
     p.appendChild(rad(t('innst_sprak'),t('innst_sprak_s'),sv));
     var lv=document.createElement('label'); lv.className='velg'; var ls=document.createElement('select'); lv.appendChild(ls); landValg(ls);
-    ls.onchange=function(){S.land=ls.value;lagre('landValgt',{land:S.land,t:Date.now()});landSprak();S.kategori='alle';synkNye();oppdater();};
+    ls.onchange=function(){S.land=ls.value;lagre('landValgt',{land:S.land,t:Date.now()});if(CFG.web){g165Land=S.land;g165Sprak=S.lang;}else{landSprak();}S.kategori='alle';synkNye();oppdater();};
     p.appendChild(rad(t('innst_land'),t('innst_land_s'),lv));
     p=seksjon(el,t('innst_om'));
     p.appendChild(rad('GiveOwl'+(CFG.versjon?' '+CFG.versjon:''), BYGGET?t('oppdatert',{d:datoTekst(BYGGET)}):''));
@@ -634,6 +637,24 @@
 
   function byttVis(v){KUN=null;S.vis=v; oppdater(); window.scrollTo(0,0);}
   function landSprak(){var m={NO:'nb',SE:'sv',DK:'da',DE:'de',FI:'fi',FR:'fr',ES:'es',IT:'it',NL:'nl',PL:'pl',TR:'tr',JP:'ja',KR:'ko',BR:'pt-BR',PT:'pt-BR'},l=m[S.land];if(l&&l!==S.lang&&sprakInfo(l)){bytteSprak(l,function(){lagre('lang',l);if(typeof planlegg==='function')planlegg();},true);}}
+
+  // G-165 (2026-12-30): on the website the country filter only changes the list; language changes only when the visitor asks.
+  var G165 = {"en":["View this page in {lang}?","Switch language","hidden by the “No purchase necessary” filter","Reset search"],"nb":["Vis siden på {lang}?","Bytt språk","skjult av filteret «Uten kjøp»","Nullstill søk"],"sv":["Visa sidan på {lang}?","Byt språk","{n} – döljs av filtret «{filter}»","Rensa sökningen"],"da":["Vis siden på {lang}?","Skift sprog","{n} – skjult af filteret «{filter}»","Nulstil søgning"],"de":["Seite auf {lang} anzeigen?","Sprache wechseln","{n} – durch den Filter «{filter}» ausgeblendet","Suche zurücksetzen"],"fi":["Näytetäänkö sivu kielellä {lang}?","Vaihda kieli","{n} – piilotettu suodattimella ”{filter}”","Tyhjennä haku"],"fr":["Afficher cette page en {lang} ?","Changer de langue","{n} – masqué par le filtre « {filter} »","Réinitialiser la recherche"],"es":["¿Mostrar esta página en {lang}?","Cambiar idioma","{n} – oculto por el filtro «{filter}»","Borrar búsqueda"],"it":["Visualizzare la pagina in {lang}?","Cambia lingua","{n} – nascosti dal filtro «{filter}»","Reimposta ricerca"],"nl":["Deze pagina in het {lang} weergeven?","Taal wijzigen","{n} – verborgen door het filter ‘{filter}’","Zoekopdracht wissen"],"pl":["Wyświetlić stronę w języku: {lang}?","Zmień język","{n} – ukryte przez filtr „{filter}”","Wyczyść wyszukiwanie"],"pt-BR":["Exibir esta página em {lang}?","Mudar idioma","{n} – oculto pelo filtro “{filter}”","Limpar pesquisa"],"tr":["Bu sayfa {lang} olarak gösterilsin mi?","Dili değiştir","{n} – «{filter}» filtresiyle gizlendi","Aramayı sıfırla"],"ja":["このページを{lang}で表示しますか？","言語を切り替える","「{filter}」フィルターで非表示：{n}","検索をリセット"],"ko":["이 페이지를 {lang}로 표시할까요?","언어 변경","‘{filter}’ 필터로 숨겨짐: {n}","검색 초기화"],"zh-Hans":["使用{lang}显示此页面？","切换语言","被“{filter}”筛选条件隐藏：{n}","重置搜索"],"hi":["इस पेज को {lang} में दिखाएँ?","भाषा बदलें","“{filter}” फ़िल्टर से छिपाए गए: {n}","खोज रीसेट करें"],"id":["Tampilkan halaman ini dalam bahasa {lang}?","Ganti bahasa","{n} – disembunyikan oleh filter “{filter}”","Atur ulang pencarian"],"ar":["هل تريد عرض هذه الصفحة باللغة {lang}؟","تغيير اللغة","{n} – مخفية بواسطة عامل التصفية «{filter}»","إعادة تعيين البحث"]};
+  var g165Land = null, g165Sprak = null;
+  function g165(){return G165[S.lang]||G165[String(S.lang).split('-')[0]]||G165.en;}
+  function g165Tegn(){
+    var el=$('g165Sprak');
+    var m={NO:'nb',SE:'sv',DK:'da',DE:'de',AT:'de',CH:'de',FI:'fi',FR:'fr',ES:'es',MX:'es',AR:'es',IT:'it',NL:'nl',PL:'pl',TR:'tr',JP:'ja',KR:'ko',BR:'pt-BR',PT:'pt-BR',US:'en',GB:'en',IE:'en',AU:'en',CA:'en',NZ:'en',ZA:'en'};
+    var l=g165Land && g165Land===S.land && g165Sprak===S.lang ? m[g165Land] : null;
+    var vis=CFG.web && S.vis==='utforsk' && l && l!==S.lang && sprakInfo(l);
+    if(!vis){if(el){el.hidden=true;el.style.display='none';}return;}
+    if(!el){el=document.createElement('p');el.id='g165Sprak';el.className='merk';el.setAttribute('role','status');el.style.cssText='margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px';var sr=document.querySelector('.sokrad');sr.parentNode.insertBefore(el,sr.nextSibling);}
+    el.hidden=false;el.style.display='flex';el.textContent='';
+    var navn=sprakInfo(l).navn;try{var dn=new Intl.DisplayNames([loc()],{type:'language'});navn=dn.of(l==='pt-BR'?'pt':l==='nb'?'nb':l)||navn;}catch(x){}
+    var sp=document.createElement('span');sp.textContent=g165()[0].replace('{lang}',navn);el.appendChild(sp);
+    var b=document.createElement('button');b.type='button';b.className='knapp lys';b.textContent=g165()[1];
+    b.onclick=function(){g165Land=null;settSprak(l);};el.appendChild(b);
+  }
   function settSprak(l){bytteSprak(l,function(){lagre('lang',S.lang);planlegg();synkNye();oppdater();},false);}
 
   function oppdater(){
@@ -649,9 +670,11 @@
       var fh=$('g147FilterHint'); if(!fh){ fh=document.createElement('p'); fh.id='g147FilterHint'; fh.className='merk g147-hint'; fh.hidden=true; var rr=$('utenKjop').closest('.rad'); rr.parentNode.insertBefore(fh, rr.nextSibling); }
       var skj=0; if(S.vis==='utforsk' && S.utenKjop) skj=ALLE.filter(function(e){ return e.type===S.type && iLand(e) && (S.visUtlopt || e._status!=='utløpt') && e.kreverKjop && (!S.kunFav || fav.has(e.id)); }).length;
       var FH={nb:['skjult av filteret «Uten kjøp»','Skjulte vises når du slår av «Uten kjøp».'],en:['hidden by the “No purchase necessary” filter'],da:['skjult af filteret «Uden køb»'],sv:['dolda av filtret «Utan köp»'],de:['durch den Filter «Ohne Kauf» ausgeblendet']};
-      fh.hidden = !(skj>0); if(skj>0) fh.textContent = skj + ' ' + (FH[S.lang]||FH[String(S.lang).split('-')[0]]||FH.en)[0];
+      if(skj>0){ var uk=S.utenKjop; S.utenKjop=false; try{ skj=KUN?0:ALLE.filter(function(e){return e.kreverKjop && treff(e);}).length; } finally{ S.utenKjop=uk; } } /* G-168: count only hidden entries that match the current search and filters */
+      fh.hidden = !(skj>0); if(skj>0){ var ft=g165()[2]; fh.textContent = ft.indexOf('{n}')>=0 ? ft.replace('{n}',String(skj)).replace('{filter}',function(){return t('uten_kjop');}) : skj + ' ' + ft; }
     }
     if(S.vis==='utforsk') tegnUtforsk(); else if(S.vis==='idag') tegnIdag(); else if(S.vis==='mine') tegnMine(); else if(S.vis==='plus') tegnPlus(); else if(S.vis==='gaver') tegnGaver(); else tegnInnst();
+    if(CFG.web)g165Tegn();
     tegnSpor(); tegnNyeBanner();
   }
 
@@ -788,7 +811,7 @@
   document.querySelectorAll('.fane').forEach(function(f){f.onclick=function(){KUN=null;S.type=f.dataset.type;S.kategori='alle';oppdater();};});
   document.querySelectorAll('#bunn button').forEach(function(b){b.onclick=function(){byttVis(b.dataset.vis);};});
   $('sok').addEventListener('input',function(ev){KUN=null;S.sok=ev.target.value;oppdater();});
-  $('land').onchange=function(ev){S.land=ev.target.value;landSprak();S.kategori='alle';synkNye();oppdater();};
+  $('land').onchange=function(ev){S.land=ev.target.value;if(CFG.web){g165Land=S.land;g165Sprak=S.lang;}else{landSprak();}S.kategori='alle';synkNye();oppdater();};
   $('sortering').onchange=function(ev){S.sort=ev.target.value;oppdater();};
   $('innsats').onchange=function(ev){S.innsats=ev.target.value;oppdater();};
   $('utenKjop').onchange=function(ev){S.utenKjop=ev.target.checked;oppdater();};
