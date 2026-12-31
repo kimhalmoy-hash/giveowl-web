@@ -580,3 +580,40 @@ html[lang="ja"] main h1,html[lang^="ja-"] main h1{word-break:normal;overflow-wra
 .g168-rss{margin:12px 0;font-size:14px}
 .g066-antall{margin:6px 0 16px;color:var(--dempet)}
 /* /g1230 */
+/* g1231 */
+/* G-170 */
+main h1,main .oppf h3,main .fs-kort h3,main .fs-t5x b,main .rk-t,main .radliste>li>a{text-wrap:balance;overflow-wrap:break-word}
+/* G-169 */
+.g169-hopp{margin:-4px 0 10px;font-size:14px;font-weight:700}.g169-hopp a{display:inline-flex;align-items:center;min-height:32px}
+#apne,.g169-hopp{scroll-margin-top:90px}
+.g169-mer{margin:-10px 0 22px}.g169-mer[hidden]{display:none}.g169-mer button{cursor:pointer;font:inherit;font-weight:700}
+@media (max-width:760px){
+main .oppfliste.g169-liste{grid-template-columns:minmax(0,1fr);gap:8px;margin-bottom:16px}
+main .oppfliste.g169-liste>article.oppf{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;row-gap:3px;align-items:center;padding:10px 12px}
+main .oppfliste.g169-liste>article.oppf>*{grid-column:1/-1;margin:0;min-width:0}
+main .oppfliste.g169-liste>article.oppf>.oppf-type{display:none}
+main .oppfliste.g169-liste>article.oppf>h3{font-size:16px;line-height:1.25}
+main .oppfliste.g169-liste>article.oppf>h3 a{padding:0}
+main .oppfliste.g169-liste>article.oppf>.arr{font-size:13px;line-height:1.3;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+main .oppfliste.g169-liste>article.oppf>.arr .arrlogo{display:none}
+main .oppfliste.g169-liste>article.oppf>dl{display:none}
+main .oppfliste.g169-liste>article.oppf.g169-uten-verdi>dl{display:block}
+main .oppfliste.g169-liste>article.oppf.g169-uten-verdi>dl dt{display:none}
+main .oppfliste.g169-liste>article.oppf.g169-uten-verdi>dl dd:not([dir]){display:none}
+main .oppfliste.g169-liste>article.oppf.g169-uten-verdi>dl dd[dir="auto"]{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;margin:0;font-size:13px}
+main .oppfliste.g169-liste>article.oppf>p.tags{grid-column:1;grid-row:3;gap:4px}
+main .oppfliste.g169-liste>article.oppf>p.tags>.tag:not(.premie):not(.engelsk):not(.slutt):not(.kjop):not(.vilkar){display:none}
+main .oppfliste.g169-liste>article.oppf>p.oppf-se{grid-column:2;grid-row:3;text-align:right;padding:0;font-size:13px;white-space:nowrap}
+main .oppfliste.g169-liste[data-g169-lukket="1"]>article.oppf:nth-of-type(n+5){display:none}
+}
+@media (min-width:761px){main .oppfliste.g169-liste[data-g169-lukket="1"]>article.oppf:nth-of-type(n+5){display:none}}
+/* G-171 */
+h4.g171-hode{font-size:15px;line-height:1.3;margin:16px 0 8px;color:var(--dempet)}
+.radinfo .g171-merke{display:inline-block;margin:0}
+.radinfo .g171-verden{font-weight:700}
+.fs-vilkar{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.fs-vilkar-t{font-size:12px;font-weight:700;border-radius:6px;padding:3px 9px;background:#F1EEE8;color:#1A2140}
+/* G-174 */
+.g174{margin:18px 0}.g174 h2{margin-top:22px}
+.g174-varsel{margin:14px 0;font-weight:700}
+/* /g1231 */

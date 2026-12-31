@@ -240,12 +240,26 @@
 (function () {
   try {
     if (!document.querySelector('.faner .f-konk .ant, .subnav-lenker .ant, .lm-n')) return;
-    fetch('/assets/nav-tall.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (t) {
+    fetch('/assets/nav-tall.json?v=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (t) {
       if (!t) return;
+      var egetLand = {};
+      var ark = location.pathname.match(/^\/c\/([a-z]{2})\/$/);
+      if (ark && document.querySelector('main h2#apne .ant')) egetLand[ark[1].toUpperCase()] = true;
+      var fs = document.getElementById('fsNaa');
+      if (fs) {
+        var fl = fs.getAttribute('data-land');
+        var fsh = document.querySelector('#fsInnhold .fs-tall a[href="/c/' + fl.toLowerCase() + '/"] b');
+        if (fl && fsh && /^\d+$/.test(fsh.textContent.trim())) {
+          var tab = document.querySelector('.faner a.f-konk[href="/c/' + fl.toLowerCase() + '/"] .ant');
+          if (tab && tab.textContent.trim() === fsh.textContent.trim()) egetLand[fl] = true;
+        }
+      }
       var cc = function (href) { var m = /^\/c\/([a-z]{2})\/$/.exec(href || ''); return m ? m[1].toUpperCase() : null; };
       var sett = function (el, n) { if (el && n != null && el.textContent !== String(n)) el.textContent = String(n); };
       Array.prototype.forEach.call(document.querySelectorAll('.faner a.f-konk, .subnav-lenker a, .lm-panel a'), function (a) {
         var k = cc(a.getAttribute('href')); if (!k || t[k] == null) return;
+        // G-173 (31.12.2026): keep the number in the HTML when this page itself shows that country's count.
+        if (a.classList.contains('f-konk') && egetLand[k]) return;
         sett(a.querySelector('.ant, .lm-n'), t[k]);
       });
       Array.prototype.forEach.call(document.querySelectorAll('.relalle a.knapp'), function (a) {
@@ -411,6 +425,38 @@ var GO_IGJEN = function (n, L, rtf) {
       var s = document.createElement('span'); s.className = 'logo-init'; s.setAttribute('aria-hidden', 'true'); s.textContent = t; img.replaceWith(s); };
     Array.prototype.forEach.call(document.querySelectorAll('.arrlogo img, .ikon.logo img'), function (img) {
       if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) init(img); else img.addEventListener('error', function () { init(img); });
+    });
+  } catch (e) {}
+})();
+
+// G-169 (31.12.2026): «closing today» shows the first four cards; all cards stay in the HTML and are visible without JavaScript.
+(function () {
+  try {
+    var lister = document.querySelectorAll('.g169-liste[data-g169]');
+    Array.prototype.forEach.call(lister, function (l) {
+      var boks = l.nextElementSibling;
+      var knapp = boks && boks.classList.contains('g169-mer') ? boks.querySelector('button') : null;
+      if (!knapp) return;
+      var apne = function () { l.removeAttribute('data-g169-lukket'); knapp.setAttribute('aria-expanded', 'true'); boks.hidden = true; };
+      l.setAttribute('data-g169-lukket', '1');
+      boks.hidden = false;
+      knapp.addEventListener('click', function () {
+        apne();
+        var kort = l.querySelectorAll(':scope > article');
+        if (kort[4]) { var a = kort[4].querySelector('h3 a'); if (a) a.focus({ preventScroll: true }); }
+      });
+      var mal = function () {
+        if (!location.hash || location.hash.length < 2) return;
+        var t; try { t = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) { return; }
+        if (t && l.contains(t) && l.getAttribute('data-g169-lukket') === '1') { apne(); t.scrollIntoView(); }
+      };
+      window.addEventListener('hashchange', mal);
+      document.addEventListener('click', function (ev) {
+        var a = ev.target.closest && ev.target.closest('a[href^="#"]'); if (!a) return;
+        var id = a.getAttribute('href').slice(1), t = id && document.getElementById(id);
+        if (t && l.contains(t)) apne();
+      });
+      mal();
     });
   } catch (e) {}
 })();

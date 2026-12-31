@@ -255,6 +255,21 @@
     return true;
   }
 
+  // G-170 (31.12.2026): keep amounts together in titles.
+function fastTall(t) {
+  if (!t) return t;
+  const NB = '\u00a0';
+  const mult = 'million(?:er|en|s)?|Million(?:en)?|miljoner?|miljoonaa?|miljoonan|milionów|miliona|miliony|milion|milioni|milione|millones|millón|milhões|milhão|milj\\.?|milliard(?:er|en|s)?|milliarder|milliarder|miljarder|miljardia|billion(?:s)?|tusen|tuhat';
+  const cur = '(?:kroner|kronor|kronen|kr\\.?|NOK|SEK|DKK|EUR|USD|NZD|AUD|CAD|GBP|CHF|PLN|CZK|ZAR|JPY|BRL|MXN|KRW|INR|euros?|dollars?|dollar|dollari|pund|pounds|frank|Francs|zł|Kč)';
+  return String(t)
+    .replace(/(?<![\d&#])(\d{1,3})(?:[ \u202f])(?=\d{3}(?!\d))/g, '$1' + NB)
+    // subsequent groups: 1 000 000
+    .replace(/(\d\u00a0\d{3})[ \u202f](?=\d{3}(?!\d))/g, '$1' + NB)
+    .replace(new RegExp('(\\d)[ \\u202f]+(?=(?:(?:' + mult + ')(?![\\p{L}])|(?:' + cur + ')(?![\\p{L}])|(?:US|NZ|AU|CA)\\$|[€$£¥]))', 'gu'), '$1' + NB)
+    .replace(new RegExp('((?:' + mult + '))[ \\u202f]+(?=(?:' + cur + ')(?![\\p{L}])|[€$£])', 'gu'), '$1' + NB)
+    .replace(/(?<![\p{L}])((?:(?:NZ|US|AU|CA|A|C|S|HK|R)\$|[€$£¥₹]|CHF|EUR|USD|NOK|SEK|DKK|PLN|ZAR|GBP|kr\.?))[ \u202f]+(?=\d)/gu, '$1' + NB);
+}
+
   function fristTekst(e){
     if(e.type==='julekalender'){
       if(e.start && e.slutt) return datoTekst(e.start)+' – '+datoTekst(e.slutt);
@@ -303,7 +318,7 @@
     n.querySelector('.navn').textContent=(S.land==='ALLE'||e.land!==S.land ? (FLAGG[e.land]||'')+' ' : '')+e.arrangor;
     var m=merkelapp(e), ml=n.querySelector('.status'); ml.textContent=m[0]; ml.classList.add(m[1]);
     if(NYE.has(e.id) && e._status!=='utløpt'){var ny=document.createElement('span');ny.className='merkelapp ny';ny.textContent=t('ny');ml.after(ny);}
-    n.querySelector('h3').textContent=e.tittel;
+    n.querySelector('h3').textContent=fastTall(e.tittel);
     n.querySelector('.premietekst').textContent=e.premie||'–';
     var dl=n.querySelector('.fakta'), rader=[[e.type==='julekalender'?t('periode'):t('frist'),fristTekst(e)],[t('slik'),slikTekst(e)]];
     if(e.innsats && t('innsats')[e.innsats]) rader.push([t('innsats_label'),t('innsats')[e.innsats]]);
@@ -440,7 +455,7 @@
     var topp=document.createElement('div'); topp.className='oppg-topp';
     topp.innerHTML='<div class="ikon" aria-hidden="true">'+IKON[e.type]+'</div><div><div class="navn"></div><h3></h3></div>'+(gj?'<span class="hake" aria-hidden="true">✓</span>':'');
     topp.querySelector('.navn').textContent=(FLAGG[e.land]||'')+' '+e.arrangor+(lukeÅpen(e)?' · '+t('luke')+' '+(+IDAG.slice(8,10)):'');
-    topp.querySelector('h3').textContent=e.tittel; k.appendChild(topp);
+    topp.querySelector('h3').textContent=fastTall(e.tittel); k.appendChild(topp);
     var r=rekke(e); if(r>=2){var rk=document.createElement('span'); rk.className='rekke'; rk.textContent='🔥 '+t('rekke',{n:r}); topp.querySelector('div:not(.ikon)').appendChild(rk);}
     var mk=document.createElement('div'); mk.className='merker';
     if(e.sponset){var s1=document.createElement('span');s1.className='merkelapp sponset';s1.textContent=t('sponset');mk.appendChild(s1);}
@@ -481,7 +496,7 @@
       snart.forEach(function(e){ var k=document.createElement('article'); k.className='oppg'; k.dataset.type=e.type;
         k.innerHTML='<div class="oppg-topp"><div class="ikon" aria-hidden="true">'+IKON[e.type]+'</div><div><div class="navn"></div><h3></h3></div></div>';
         var a=kalAar(e); k.querySelector('.navn').textContent=(FLAGG[e.land]||'')+' '+e.arrangor+' · '+t('starter',{d:datoTekst(e.start||a+'-12-01')});
-        k.querySelector('h3').textContent=e.tittel; var dt=document.createElement('details'); dt.className='rute-boks'; dt.innerHTML='<summary></summary>'; dt.querySelector('summary').textContent=t('luker_vis')+' ▾'; dt.appendChild(lukeRute(e)); k.appendChild(dt); g.appendChild(k); });
+        k.querySelector('h3').textContent=fastTall(e.tittel); var dt=document.createElement('details'); dt.className='rute-boks'; dt.innerHTML='<summary></summary>'; dt.querySelector('summary').textContent=t('luker_vis')+' ▾'; dt.appendChild(lukeRute(e)); k.appendChild(dt); g.appendChild(k); });
       el.appendChild(g); }
     if(!y && !snart.length){ var tt=document.createElement('div'); tt.className='tom'; tt.style.marginTop='14px'; tt.innerHTML=ugleSvg(72)+'<strong></strong><div class="rad"></div>'; tt.querySelector('strong').textContent=t('tom_fav_t');
       var b=document.createElement('button'); b.className='knapp'; b.type='button'; b.textContent=t('nav_utforsk'); b.onclick=function(){S.type='julekalender'; byttVis('utforsk');}; tt.querySelector('.rad').appendChild(b); el.appendChild(tt); }

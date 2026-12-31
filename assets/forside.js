@@ -40,8 +40,21 @@
   var LOKAL = { en: 1, nb: 1, sv: 1, da: 1, de: 1 };
   function usaValgt() { return (new URLSearchParams(location.search).get('land') || '').toUpperCase() === 'US' || hent('usa', false) === true; }
   function usaModus() { return LOKAL[vil.lang] || vil.land !== 'US' ? '' : usaValgt() ? 'merk' : 'skjul'; }
+  var vilkarVenter = {};
   function tema() { return document.body.getAttribute('data-tema') || 'noytral'; }
+  var vilkarCache = {};
   function tegn() {
+    if (K.vilkarFil && !vilkarCache[vil.lang]) {
+      var langNaa = vil.lang;
+      if (!vilkarVenter[langNaa]) {
+        vilkarVenter[langNaa] = fetch('/assets/vilkar-' + encodeURIComponent(langNaa) + '.json', { cache: 'no-cache' })
+          .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+          .catch(function () { return {}; })
+          .then(function (d) { vilkarCache[langNaa] = d; if (vil.lang === langNaa) tegn(); });
+      }
+      return;
+    }
+    if (K.vilkarFil) K.vilkar = vilkarCache[vil.lang];
     var o = { alle: alle, land: vil.land, lang: vil.lang, locale: K.locale[vil.lang] || vil.lang, T: K.T[vil.lang] || K.T.en, K: K, idag: idag(), tema: tema(), bygget: K.bygget, usa: usaModus(), apne: apne };
     document.getElementById('fsInnhold').innerHTML = R.innhold(o);
     var h = document.getElementById('fsHelt'); if (h) h.innerHTML = R.helt(o);
